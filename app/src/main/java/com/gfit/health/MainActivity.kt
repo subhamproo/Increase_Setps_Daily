@@ -51,6 +51,7 @@ class MainActivity : ComponentActivity() {
     private val requiredPermissions = setOf(
         HealthPermission.getReadPermission(StepsRecord::class),
         HealthPermission.getWritePermission(StepsRecord::class),
+        HealthPermission.getReadPermission(DistanceRecord::class),
         HealthPermission.getWritePermission(DistanceRecord::class)
     )
 
@@ -311,27 +312,37 @@ class MainActivity : ComponentActivity() {
                 }
                 val today = LocalDate.now(ZoneId.of("Asia/Kolkata"))
                 val zone  = ZoneId.of("Asia/Kolkata")
-                val resp  = client.readRecords(ReadRecordsRequest(StepsRecord::class,
-                    TimeRangeFilter.between(
-                        today.atStartOfDay(zone).toInstant(),
-                        today.plusDays(1).atStartOfDay(zone).toInstant()
-                    )))
-                val own    = resp.records.filter { it.metadata.dataOrigin.packageName == packageName }
-                val ownSum = own.sumOf { it.count }
-                val allSum = resp.records.sumOf { it.count }
-                val sources = resp.records
+                val start = today.atStartOfDay(zone).toInstant()
+                val end   = today.plusDays(1).atStartOfDay(zone).toInstant()
+                val filter = TimeRangeFilter.between(start, end)
+
+                // Read steps
+                val stepResp = client.readRecords(ReadRecordsRequest(StepsRecord::class, filter))
+                val ownSteps    = stepResp.records.filter { it.metadata.dataOrigin.packageName == packageName }
+                val ownStepSum  = ownSteps.sumOf { it.count }
+                val allStepSum  = stepResp.records.sumOf { it.count }
+
+                // Read distance (now we have READ_DISTANCE permission)
+                val distResp = client.readRecords(ReadRecordsRequest(DistanceRecord::class, filter))
+                val ownDist    = distResp.records.filter { it.metadata.dataOrigin.packageName == packageName }
+                val ownDistKm  = ownDist.sumOf { it.distance.inMeters } / 1000.0
+                val allDistKm  = distResp.records.sumOf { it.distance.inMeters } / 1000.0
+
+                val sources = stepResp.records
                     .groupBy { it.metadata.dataOrigin.packageName }
                     .entries.joinToString("\n") { (pkg, recs) ->
                         "  ${pkg.substringAfterLast('.')}: ${recs.sumOf { it.count }} steps"
                     }
+
                 status.text = "Verify · $today\n" +
-                        "Fit (this app): ${own.size} records · $ownSum steps\n\n" +
-                        "All sources:\n$sources\n\nTotal: $allSum steps"
+                        "Fit (this app): ${ownSteps.size} records · $ownStepSum steps · ${"%.2f".format(ownDistKm)} km\n" +
+                        "All sources: $allStepSum steps · ${"%.2f".format(allDistKm)} km\n\n" +
+                        "Sources:\n$sources"
             }.onFailure { status.text = "Verify failed: ${it.message}" }
         }
     }
 
-    // ── 5. Delete today's OWN records ────────────────────────────────────────
+    // ── 5. Delete today's OWN records (steps + distance) ─────────────────────
 
     private fun deleteTodayRecords() {
         lifecycleScope.launch {
@@ -340,23 +351,30 @@ class MainActivity : ComponentActivity() {
                 if (!g.containsAll(requiredPermissions)) {
                     status.text = "Grant permissions first."; return@launch
                 }
-                val today = LocalDate.now(ZoneId.of("Asia/Kolkata"))
-                val zone  = ZoneId.of("Asia/Kolkata")
-                val resp  = client.readRecords(ReadRecordsRequest(StepsRecord::class,
-                    TimeRangeFilter.between(
-                        today.atStartOfDay(zone).toInstant(),
-                        today.plusDays(1).atStartOfDay(zone).toInstant()
-                    )))
-                val own = resp.records.filter { it.metadata.dataOrigin.packageName == packageName }
-                if (own.isEmpty()) {
-                    status.text = "No Fit records for $today."; return@launch
+                val today  = LocalDate.now(ZoneId.of("Asia/Kolkata"))
+                val zone   = ZoneId.of("Asia/Kolkata")
+                val start  = today.atStartOfDay(zone).toInstant()
+                val end    = today.plusDays(1).atStartOfDay(zone).toInstant()
+                val filter = TimeRangeFilter.between(start, end)
+
+                // Count what's ours before deleting
+                val stepResp = client.readRecords(ReadRecordsRequest(StepsRecord::class, filter))
+                val distResp = client.readRecords(ReadRecordsRequest(DistanceRecord::class, filter))
+                val ownSteps = stepResp.records.filter { it.metadata.dataOrigin.packageName == packageName }
+                val ownDist  = distResp.records.filter { it.metadata.dataOrigin.packageName == packageName }
+
+                if (ownSteps.isEmpty() && ownDist.isEmpty()) {
+                    status.text = "No Fit records for $today to delete."; return@launch
                 }
-                client.deleteRecords(StepsRecord::class,
-                    TimeRangeFilter.between(
-                        today.atStartOfDay(zone).toInstant(),
-                        today.plusDays(1).atStartOfDay(zone).toInstant()
-                    ))
-                status.text = "✓ Deleted ${own.size} records for $today.\nGenerate + Push again for a fresh push."
+
+                // Delete BOTH step records AND distance records
+                client.deleteRecords(StepsRecord::class, filter)
+                client.deleteRecords(DistanceRecord::class, filter)
+
+                status.text = "✓ Deleted for $today:\n" +
+                        "  ${ownSteps.size} step records\n" +
+                        "  ${ownDist.size} distance records\n\n" +
+                        "Generate + Push again for a fresh push."
             }.onFailure { status.text = "Delete failed: ${it.message}" }
         }
     }
