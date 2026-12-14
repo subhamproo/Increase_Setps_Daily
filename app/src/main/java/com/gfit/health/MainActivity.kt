@@ -1,6 +1,9 @@
 package com.gfit.health
 
+import android.Manifest
 import android.content.Intent
+import android.content.pm.PackageManager
+import android.os.Build
 import android.os.Bundle
 import android.view.Gravity
 import android.widget.Button
@@ -89,6 +92,8 @@ class MainActivity : ComponentActivity() {
             btn("3 · Push to Health Connect")       { pushToHealthConnect() },
             btn("4 · Verify Records")               { verifyRecords() },
             btn("5 · Delete MY Today's Records")    { deleteTodayRecords() },
+            btn("6 · Schedule Daily Auto-Push 8AM") { scheduleAutoPush() },
+            btn("7 · Cancel Auto-Push")             { cancelAutoPush() },
             btn("Open Health Connect") {
                 runCatching {
                     startActivity(Intent("androidx.health.ACTION_HEALTH_CONNECT_SETTINGS"))
@@ -139,8 +144,8 @@ class MainActivity : ComponentActivity() {
         val today = LocalDate.now(ZoneId.of("Asia/Kolkata"))
         val zone  = ZoneId.of("Asia/Kolkata")
 
-        // ── Random target: 10 000 – 19 999 steps ─────────────────────────────
-        val targetSteps = 10_000L + rng.nextInt(10_000)
+        // ── Random target: 10 000 – 12 000 steps ─────────────────────────────
+        val targetSteps = 10_000L + rng.nextInt(2_001)
 
         // ── Random template from 3-day library ───────────────────────────────
         val templateFile = TEMPLATES[rng.nextInt(TEMPLATES.size)]
@@ -354,6 +359,36 @@ class MainActivity : ComponentActivity() {
                 status.text = "✓ Deleted ${own.size} records for $today.\nGenerate + Push again for a fresh push."
             }.onFailure { status.text = "Delete failed: ${it.message}" }
         }
+    }
+
+    // ── 6. Schedule auto-push ─────────────────────────────────────────────────
+
+    private fun scheduleAutoPush() {
+        // Request notification permission on Android 13+
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+            if (checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS)
+                    != PackageManager.PERMISSION_GRANTED) {
+                requestPermissions(arrayOf(Manifest.permission.POST_NOTIFICATIONS), 101)
+            }
+        }
+        DailyScheduler.schedule(this)
+        // Persist the user's preference so BootReceiver can re-schedule after reboot
+        getSharedPreferences("fit_prefs", MODE_PRIVATE)
+            .edit().putBoolean("auto_push_enabled", true).apply()
+        status.text = "✓ Daily auto-push scheduled!\n" +
+                DailyScheduler.nextRunDescription(this) + "\n\n" +
+                "Every day at 08:00 IST the app will auto-generate\n" +
+                "10,000–12,000 steps and push to Health Connect.\n" +
+                "You'll get a notification when it's done."
+    }
+
+    // ── 7. Cancel auto-push ───────────────────────────────────────────────────
+
+    private fun cancelAutoPush() {
+        DailyScheduler.cancel(this)
+        getSharedPreferences("fit_prefs", MODE_PRIVATE)
+            .edit().putBoolean("auto_push_enabled", false).apply()
+        status.text = "Auto-push cancelled. Use buttons 2+3 to push manually."
     }
 
     // ── Util ──────────────────────────────────────────────────────────────────

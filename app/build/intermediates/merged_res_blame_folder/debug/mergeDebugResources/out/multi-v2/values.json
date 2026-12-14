@@ -38,23 +38,6 @@
                     }
                 },
                 {
-                    "source": "/home/subhampro/Downloads/RESTORE HEALTH/StepRestore9282-src/StepRestore9282/app/src/main/res/values/strings.xml",
-                    "from": {
-                        "startLines": "1",
-                        "startColumns": "4",
-                        "startOffsets": "16",
-                        "endColumns": "40",
-                        "endOffsets": "52"
-                    },
-                    "to": {
-                        "startLines": "92",
-                        "startColumns": "4",
-                        "startOffsets": "5501",
-                        "endColumns": "40",
-                        "endOffsets": "5537"
-                    }
-                },
-                {
                     "source": "/home/subhampro/.gradle/caches/8.13/transforms/1dabfb0f6dda65a2bd8d6f8b62e71d01/transformed/core-1.13.1/res/values/values.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,98,99,103,104,105,106,112,122,155,176,209",
@@ -105,6 +88,23 @@
                         "startOffsets": "4197,5184",
                         "endColumns": "41,59",
                         "endOffsets": "4234,5239"
+                    }
+                },
+                {
+                    "source": "/home/subhampro/Downloads/Increase_Setps_Daily/app/src/main/res/values/strings.xml",
+                    "from": {
+                        "startLines": "1",
+                        "startColumns": "4",
+                        "startOffsets": "16",
+                        "endColumns": "40",
+                        "endOffsets": "52"
+                    },
+                    "to": {
+                        "startLines": "92",
+                        "startColumns": "4",
+                        "startOffsets": "5501",
+                        "endColumns": "40",
+                        "endOffsets": "5537"
                     }
                 },
                 {
