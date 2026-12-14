@@ -1,0 +1,2853 @@
+{
+  "date": "2026-12-08",
+  "timezone": "Asia/Kolkata",
+  "source_file": "derived_com.google.step_count.delta_com.google.android.fit_realme_RMX5061_bf0f1cee42069002_top_level.json",
+  "record_count": 474,
+  "total_steps": 18235,
+  "records": [
+    {
+      "start_time": "2026-12-08T00:10:57.930835+05:30",
+      "end_time": "2026-12-08T00:11:57.930835+05:30",
+      "steps": 7,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T07:42:36.663674+05:30",
+      "end_time": "2026-12-08T07:43:36.663674+05:30",
+      "steps": 8,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T07:43:56.334336+05:30",
+      "end_time": "2026-12-08T07:44:56.334336+05:30",
+      "steps": 17,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T07:44:56.334336+05:30",
+      "end_time": "2026-12-08T07:46:04.531196+05:30",
+      "steps": 131,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T07:46:04.531196+05:30",
+      "end_time": "2026-12-08T07:46:26.658832+05:30",
+      "steps": 42,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T07:46:26.658832+05:30",
+      "end_time": "2026-12-08T07:47:05.991402+05:30",
+      "steps": 74,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T07:47:05.991402+05:30",
+      "end_time": "2026-12-08T07:47:22.581678+05:30",
+      "steps": 27,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T07:47:22.581678+05:30",
+      "end_time": "2026-12-08T07:47:39.726419+05:30",
+      "steps": 34,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T07:47:39.726419+05:30",
+      "end_time": "2026-12-08T07:49:39.732154+05:30",
+      "steps": 146,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T07:49:39.732154+05:30",
+      "end_time": "2026-12-08T07:50:22.085967+05:30",
+      "steps": 85,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T07:50:22.085967+05:30",
+      "end_time": "2026-12-08T07:50:54.357927+05:30",
+      "steps": 61,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T07:50:54.357927+05:30",
+      "end_time": "2026-12-08T07:51:20.574148+05:30",
+      "steps": 49,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T07:51:20.574148+05:30",
+      "end_time": "2026-12-08T07:51:37.727212+05:30",
+      "steps": 33,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T07:51:37.727212+05:30",
+      "end_time": "2026-12-08T07:52:53.358051+05:30",
+      "steps": 146,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T07:52:53.358051+05:30",
+      "end_time": "2026-12-08T07:53:19.576173+05:30",
+      "steps": 50,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T07:53:19.576173+05:30",
+      "end_time": "2026-12-08T07:53:44.786076+05:30",
+      "steps": 48,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T07:53:44.786076+05:30",
+      "end_time": "2026-12-08T07:54:18.990949+05:30",
+      "steps": 64,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T07:54:18.990949+05:30",
+      "end_time": "2026-12-08T07:54:44.181291+05:30",
+      "steps": 46,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T07:54:44.181291+05:30",
+      "end_time": "2026-12-08T07:55:10.390453+05:30",
+      "steps": 48,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T07:55:10.390453+05:30",
+      "end_time": "2026-12-08T07:55:35.601167+05:30",
+      "steps": 46,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T07:55:35.601167+05:30",
+      "end_time": "2026-12-08T07:56:02.827579+05:30",
+      "steps": 51,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T07:56:02.827579+05:30",
+      "end_time": "2026-12-08T07:56:31.061712+05:30",
+      "steps": 53,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T07:56:31.061712+05:30",
+      "end_time": "2026-12-08T07:57:00.324669+05:30",
+      "steps": 50,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T07:57:00.324669+05:30",
+      "end_time": "2026-12-08T07:57:28.560888+05:30",
+      "steps": 54,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T07:57:28.560888+05:30",
+      "end_time": "2026-12-08T07:57:53.768041+05:30",
+      "steps": 46,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T07:57:53.768041+05:30",
+      "end_time": "2026-12-08T07:58:10.910015+05:30",
+      "steps": 30,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T07:58:10.910015+05:30",
+      "end_time": "2026-12-08T07:58:40.152117+05:30",
+      "steps": 53,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T07:58:40.152117+05:30",
+      "end_time": "2026-12-08T07:59:08.405429+05:30",
+      "steps": 55,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T07:59:08.405429+05:30",
+      "end_time": "2026-12-08T07:59:23.531167+05:30",
+      "steps": 31,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T07:59:23.531167+05:30",
+      "end_time": "2026-12-08T07:59:56.806555+05:30",
+      "steps": 66,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T07:59:56.806555+05:30",
+      "end_time": "2026-12-08T08:00:21.006757+05:30",
+      "steps": 48,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:00:21.006757+05:30",
+      "end_time": "2026-12-08T08:01:04.357887+05:30",
+      "steps": 52,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:01:04.357887+05:30",
+      "end_time": "2026-12-08T08:01:11.414121+05:30",
+      "steps": 14,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:01:11.414121+05:30",
+      "end_time": "2026-12-08T08:01:40.657508+05:30",
+      "steps": 41,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:01:40.657508+05:30",
+      "end_time": "2026-12-08T08:01:48.722360+05:30",
+      "steps": 17,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:01:49.266115+05:30",
+      "end_time": "2026-12-08T08:02:53.266119+05:30",
+      "steps": 32,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:02:53.266119+05:30",
+      "end_time": "2026-12-08T08:03:11.416532+05:30",
+      "steps": 33,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:03:11.416532+05:30",
+      "end_time": "2026-12-08T08:04:01.823270+05:30",
+      "steps": 79,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:04:01.823270+05:30",
+      "end_time": "2026-12-08T08:04:29.947652+05:30",
+      "steps": 18,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:04:29.947652+05:30",
+      "end_time": "2026-12-08T08:04:32.972712+05:30",
+      "steps": 3,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:05:22.881182+05:30",
+      "end_time": "2026-12-08T08:06:22.881182+05:30",
+      "steps": 7,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:07:42.067265+05:30",
+      "end_time": "2026-12-08T08:08:42.067267+05:30",
+      "steps": 30,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:08:42.067267+05:30",
+      "end_time": "2026-12-08T08:08:44.084146+05:30",
+      "steps": 4,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:08:44.084146+05:30",
+      "end_time": "2026-12-08T08:09:31.512345+05:30",
+      "steps": 25,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:09:31.512345+05:30",
+      "end_time": "2026-12-08T08:09:42.605907+05:30",
+      "steps": 15,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:09:42.605907+05:30",
+      "end_time": "2026-12-08T08:10:04.511198+05:30",
+      "steps": 24,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:10:54.399072+05:30",
+      "end_time": "2026-12-08T08:11:54.399072+05:30",
+      "steps": 6,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:11:54.399072+05:30",
+      "end_time": "2026-12-08T08:12:20.618078+05:30",
+      "steps": 27,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:12:20.618078+05:30",
+      "end_time": "2026-12-08T08:12:31.711331+05:30",
+      "steps": 10,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:12:31.711331+05:30",
+      "end_time": "2026-12-08T08:13:21.123743+05:30",
+      "steps": 6,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:13:21.123743+05:30",
+      "end_time": "2026-12-08T08:13:26.165480+05:30",
+      "steps": 6,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:13:36.757856+05:30",
+      "end_time": "2026-12-08T08:14:36.757856+05:30",
+      "steps": 14,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:14:36.757856+05:30",
+      "end_time": "2026-12-08T08:14:39.781585+05:30",
+      "steps": 1,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:15:42.812536+05:30",
+      "end_time": "2026-12-08T08:16:42.812536+05:30",
+      "steps": 17,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:16:42.812536+05:30",
+      "end_time": "2026-12-08T08:17:28.406848+05:30",
+      "steps": 30,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:17:40.475466+05:30",
+      "end_time": "2026-12-08T08:19:36.475464+05:30",
+      "steps": 58,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:19:36.475464+05:30",
+      "end_time": "2026-12-08T08:20:20.840250+05:30",
+      "steps": 73,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:20:20.840250+05:30",
+      "end_time": "2026-12-08T08:21:41.462324+05:30",
+      "steps": 130,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:21:41.462324+05:30",
+      "end_time": "2026-12-08T08:21:44.488296+05:30",
+      "steps": 6,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:21:44.488296+05:30",
+      "end_time": "2026-12-08T08:22:48.012775+05:30",
+      "steps": 126,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:22:48.012775+05:30",
+      "end_time": "2026-12-08T08:23:04.147781+05:30",
+      "steps": 31,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:23:04.147781+05:30",
+      "end_time": "2026-12-08T08:23:48.529449+05:30",
+      "steps": 67,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:27:24.014564+05:30",
+      "end_time": "2026-12-08T08:28:46.014567+05:30",
+      "steps": 41,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:28:46.014567+05:30",
+      "end_time": "2026-12-08T08:29:06.172640+05:30",
+      "steps": 39,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:29:06.172640+05:30",
+      "end_time": "2026-12-08T08:29:39.451316+05:30",
+      "steps": 56,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:29:39.451316+05:30",
+      "end_time": "2026-12-08T08:30:36.940288+05:30",
+      "steps": 62,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:34:09.147849+05:30",
+      "end_time": "2026-12-08T08:35:09.147849+05:30",
+      "steps": 28,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:35:09.147849+05:30",
+      "end_time": "2026-12-08T08:35:32.333704+05:30",
+      "steps": 19,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:35:32.333704+05:30",
+      "end_time": "2026-12-08T08:35:40.401721+05:30",
+      "steps": 12,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:35:40.401721+05:30",
+      "end_time": "2026-12-08T08:36:22.768387+05:30",
+      "steps": 5,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:36:22.768387+05:30",
+      "end_time": "2026-12-08T08:36:42.937602+05:30",
+      "steps": 10,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:39:56.006864+05:30",
+      "end_time": "2026-12-08T08:40:56.006864+05:30",
+      "steps": 5,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:41:10.458226+05:30",
+      "end_time": "2026-12-08T08:42:10.458226+05:30",
+      "steps": 8,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:52:56.250652+05:30",
+      "end_time": "2026-12-08T08:53:56.250652+05:30",
+      "steps": 14,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:53:56.250652+05:30",
+      "end_time": "2026-12-08T08:54:41.631449+05:30",
+      "steps": 32,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:54:41.631449+05:30",
+      "end_time": "2026-12-08T08:56:00.528394+05:30",
+      "steps": 61,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:56:00.528394+05:30",
+      "end_time": "2026-12-08T08:56:17.663176+05:30",
+      "steps": 10,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:56:17.663176+05:30",
+      "end_time": "2026-12-08T08:57:01.029531+05:30",
+      "steps": 60,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:57:01.029531+05:30",
+      "end_time": "2026-12-08T08:57:59.243015+05:30",
+      "steps": 15,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:57:59.243015+05:30",
+      "end_time": "2026-12-08T08:58:47.650465+05:30",
+      "steps": 38,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:58:47.650465+05:30",
+      "end_time": "2026-12-08T08:59:10.805262+05:30",
+      "steps": 30,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T08:59:10.805262+05:30",
+      "end_time": "2026-12-08T09:00:00.225102+05:30",
+      "steps": 23,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T09:00:00.225102+05:30",
+      "end_time": "2026-12-08T09:00:42.564292+05:30",
+      "steps": 65,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T09:01:06.284407+05:30",
+      "end_time": "2026-12-08T09:02:06.284407+05:30",
+      "steps": 12,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T09:03:32.070740+05:30",
+      "end_time": "2026-12-08T09:04:32.070740+05:30",
+      "steps": 28,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T09:04:32.070740+05:30",
+      "end_time": "2026-12-08T09:05:12.258722+05:30",
+      "steps": 74,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T09:05:12.258722+05:30",
+      "end_time": "2026-12-08T09:05:39.532268+05:30",
+      "steps": 5,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T09:09:52.231458+05:30",
+      "end_time": "2026-12-08T09:10:52.231458+05:30",
+      "steps": 19,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T09:15:42.176353+05:30",
+      "end_time": "2026-12-08T09:16:42.176353+05:30",
+      "steps": 21,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T09:17:20.030723+05:30",
+      "end_time": "2026-12-08T09:18:20.030723+05:30",
+      "steps": 12,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T09:20:01.107392+05:30",
+      "end_time": "2026-12-08T09:21:01.107392+05:30",
+      "steps": 16,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T09:21:01.107392+05:30",
+      "end_time": "2026-12-08T09:21:03.093756+05:30",
+      "steps": 3,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T09:21:03.093756+05:30",
+      "end_time": "2026-12-08T09:21:47.479415+05:30",
+      "steps": 22,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T09:31:35.991459+05:30",
+      "end_time": "2026-12-08T09:32:41.991462+05:30",
+      "steps": 33,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T09:37:37.562382+05:30",
+      "end_time": "2026-12-08T09:38:37.562382+05:30",
+      "steps": 25,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T09:38:37.562382+05:30",
+      "end_time": "2026-12-08T09:39:14.877182+05:30",
+      "steps": 15,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T09:39:14.877182+05:30",
+      "end_time": "2026-12-08T09:40:10.359610+05:30",
+      "steps": 81,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T09:40:10.359610+05:30",
+      "end_time": "2026-12-08T09:40:27.489634+05:30",
+      "steps": 32,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T09:40:36.058690+05:30",
+      "end_time": "2026-12-08T09:41:36.058690+05:30",
+      "steps": 14,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T09:41:36.058690+05:30",
+      "end_time": "2026-12-08T09:41:37.067170+05:30",
+      "steps": 1,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T09:42:59.701551+05:30",
+      "end_time": "2026-12-08T09:44:51.701559+05:30",
+      "steps": 56,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T09:44:51.701559+05:30",
+      "end_time": "2026-12-08T09:45:12.789460+05:30",
+      "steps": 37,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T09:53:24.316356+05:30",
+      "end_time": "2026-12-08T09:54:24.316356+05:30",
+      "steps": 16,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T09:55:48.536168+05:30",
+      "end_time": "2026-12-08T09:56:48.536168+05:30",
+      "steps": 7,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T09:58:13.583533+05:30",
+      "end_time": "2026-12-08T09:59:13.583533+05:30",
+      "steps": 26,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T09:59:13.583533+05:30",
+      "end_time": "2026-12-08T09:59:31.775681+05:30",
+      "steps": 16,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T09:59:31.775681+05:30",
+      "end_time": "2026-12-08T10:00:21.192355+05:30",
+      "steps": 32,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T10:00:21.192355+05:30",
+      "end_time": "2026-12-08T10:00:37.328094+05:30",
+      "steps": 15,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T10:00:37.328094+05:30",
+      "end_time": "2026-12-08T10:01:07.581915+05:30",
+      "steps": 33,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T10:01:07.581915+05:30",
+      "end_time": "2026-12-08T10:01:59.012836+05:30",
+      "steps": 27,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T10:07:09.021403+05:30",
+      "end_time": "2026-12-08T10:08:09.021403+05:30",
+      "steps": 13,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T10:08:13.690120+05:30",
+      "end_time": "2026-12-08T10:09:13.690120+05:30",
+      "steps": 21,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T10:09:37.210723+05:30",
+      "end_time": "2026-12-08T10:12:09.210727+05:30",
+      "steps": 76,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T10:12:09.210727+05:30",
+      "end_time": "2026-12-08T10:13:33.966278+05:30",
+      "steps": 65,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T10:13:33.966278+05:30",
+      "end_time": "2026-12-08T10:13:39.987072+05:30",
+      "steps": 11,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T10:13:39.987072+05:30",
+      "end_time": "2026-12-08T10:14:15.183637+05:30",
+      "steps": 47,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T10:14:15.183637+05:30",
+      "end_time": "2026-12-08T10:14:17.202450+05:30",
+      "steps": 4,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T10:16:26.684499+05:30",
+      "end_time": "2026-12-08T10:17:26.684499+05:30",
+      "steps": 16,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T10:17:26.684499+05:30",
+      "end_time": "2026-12-08T10:18:00.932318+05:30",
+      "steps": 38,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T10:18:00.932318+05:30",
+      "end_time": "2026-12-08T10:18:51.359029+05:30",
+      "steps": 81,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T10:18:51.359029+05:30",
+      "end_time": "2026-12-08T10:19:01.446222+05:30",
+      "steps": 19,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T10:19:01.446222+05:30",
+      "end_time": "2026-12-08T10:19:47.845142+05:30",
+      "steps": 56,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T10:19:47.845142+05:30",
+      "end_time": "2026-12-08T10:19:52.888941+05:30",
+      "steps": 1,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T10:19:52.888941+05:30",
+      "end_time": "2026-12-08T10:20:52.381054+05:30",
+      "steps": 5,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T10:20:52.381054+05:30",
+      "end_time": "2026-12-08T10:21:24.661352+05:30",
+      "steps": 34,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T10:21:24.661352+05:30",
+      "end_time": "2026-12-08T10:21:35.754233+05:30",
+      "steps": 12,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T10:32:49.575411+05:30",
+      "end_time": "2026-12-08T10:37:29.575415+05:30",
+      "steps": 140,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T10:37:29.575415+05:30",
+      "end_time": "2026-12-08T10:37:30.583447+05:30",
+      "steps": 2,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T10:37:30.583447+05:30",
+      "end_time": "2026-12-08T10:38:40.173543+05:30",
+      "steps": 77,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T10:39:03.853048+05:30",
+      "end_time": "2026-12-08T10:40:03.853048+05:30",
+      "steps": 19,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T10:43:07.812813+05:30",
+      "end_time": "2026-12-08T10:44:07.812813+05:30",
+      "steps": 13,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T10:45:24.981906+05:30",
+      "end_time": "2026-12-08T10:46:24.981906+05:30",
+      "steps": 13,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T10:46:24.981906+05:30",
+      "end_time": "2026-12-08T10:46:32.061785+05:30",
+      "steps": 11,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T10:47:09.235878+05:30",
+      "end_time": "2026-12-08T10:48:49.235876+05:30",
+      "steps": 50,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T10:48:49.235876+05:30",
+      "end_time": "2026-12-08T10:49:48.725478+05:30",
+      "steps": 68,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T10:49:48.725478+05:30",
+      "end_time": "2026-12-08T10:49:57.771046+05:30",
+      "steps": 8,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T10:50:29.572030+05:30",
+      "end_time": "2026-12-08T10:51:29.572030+05:30",
+      "steps": 25,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T10:54:43.222498+05:30",
+      "end_time": "2026-12-08T10:55:43.222498+05:30",
+      "steps": 14,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T11:00:29.112855+05:30",
+      "end_time": "2026-12-08T11:01:29.112855+05:30",
+      "steps": 12,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T11:03:12.782965+05:30",
+      "end_time": "2026-12-08T11:04:44.782967+05:30",
+      "steps": 46,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T11:04:44.782967+05:30",
+      "end_time": "2026-12-08T11:05:07.957989+05:30",
+      "steps": 32,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T11:05:07.957989+05:30",
+      "end_time": "2026-12-08T11:05:35.185804+05:30",
+      "steps": 27,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T11:05:40.765599+05:30",
+      "end_time": "2026-12-08T11:06:42.765600+05:30",
+      "steps": 31,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T11:06:42.765600+05:30",
+      "end_time": "2026-12-08T11:06:49.823716+05:30",
+      "steps": 5,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T11:06:49.823716+05:30",
+      "end_time": "2026-12-08T11:07:40.250627+05:30",
+      "steps": 12,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T11:07:40.250627+05:30",
+      "end_time": "2026-12-08T11:08:30.675883+05:30",
+      "steps": 52,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T11:08:30.675883+05:30",
+      "end_time": "2026-12-08T11:08:45.802525+05:30",
+      "steps": 19,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T11:08:45.802525+05:30",
+      "end_time": "2026-12-08T11:09:30.863307+05:30",
+      "steps": 60,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T11:09:30.863307+05:30",
+      "end_time": "2026-12-08T11:09:45.988294+05:30",
+      "steps": 28,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T11:09:45.988294+05:30",
+      "end_time": "2026-12-08T11:10:04.120254+05:30",
+      "steps": 30,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T11:12:32.178954+05:30",
+      "end_time": "2026-12-08T11:13:32.178954+05:30",
+      "steps": 8,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T11:15:52.017494+05:30",
+      "end_time": "2026-12-08T11:17:06.017501+05:30",
+      "steps": 37,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T11:17:06.017501+05:30",
+      "end_time": "2026-12-08T11:17:27.176001+05:30",
+      "steps": 17,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T11:17:27.176001+05:30",
+      "end_time": "2026-12-08T11:18:04.713067+05:30",
+      "steps": 55,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T11:30:37.141884+05:30",
+      "end_time": "2026-12-08T11:32:39.141883+05:30",
+      "steps": 61,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T11:32:39.141883+05:30",
+      "end_time": "2026-12-08T11:32:59.353836+05:30",
+      "steps": 19,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T11:32:59.353836+05:30",
+      "end_time": "2026-12-08T11:33:28.368956+05:30",
+      "steps": 23,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T11:33:28.368956+05:30",
+      "end_time": "2026-12-08T11:33:50.546870+05:30",
+      "steps": 7,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T11:33:50.546870+05:30",
+      "end_time": "2026-12-08T11:34:09.712243+05:30",
+      "steps": 5,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T11:37:15.357511+05:30",
+      "end_time": "2026-12-08T11:38:15.357511+05:30",
+      "steps": 19,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T11:38:15.357511+05:30",
+      "end_time": "2026-12-08T11:39:11.907612+05:30",
+      "steps": 13,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T11:39:11.907612+05:30",
+      "end_time": "2026-12-08T11:39:23.084501+05:30",
+      "steps": 10,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T11:48:04.506310+05:30",
+      "end_time": "2026-12-08T11:49:04.506310+05:30",
+      "steps": 2,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T11:50:37.614685+05:30",
+      "end_time": "2026-12-08T11:51:37.614685+05:30",
+      "steps": 10,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T11:51:37.614685+05:30",
+      "end_time": "2026-12-08T11:52:36.111161+05:30",
+      "steps": 12,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T11:52:55.648427+05:30",
+      "end_time": "2026-12-08T11:53:55.648427+05:30",
+      "steps": 18,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T11:53:55.648427+05:30",
+      "end_time": "2026-12-08T11:54:40.029575+05:30",
+      "steps": 10,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T11:54:40.029575+05:30",
+      "end_time": "2026-12-08T11:55:14.325136+05:30",
+      "steps": 34,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T11:55:22.200133+05:30",
+      "end_time": "2026-12-08T11:56:56.200139+05:30",
+      "steps": 47,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T11:56:56.200139+05:30",
+      "end_time": "2026-12-08T11:57:56.721430+05:30",
+      "steps": 63,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T11:57:56.721430+05:30",
+      "end_time": "2026-12-08T11:58:12.861503+05:30",
+      "steps": 21,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T12:04:23.690080+05:30",
+      "end_time": "2026-12-08T12:05:23.690080+05:30",
+      "steps": 11,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T12:05:23.690080+05:30",
+      "end_time": "2026-12-08T12:06:30.145458+05:30",
+      "steps": 56,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T12:06:30.145458+05:30",
+      "end_time": "2026-12-08T12:07:25.529736+05:30",
+      "steps": 29,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T12:07:25.529736+05:30",
+      "end_time": "2026-12-08T12:07:27.547529+05:30",
+      "steps": 2,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T12:18:32.636353+05:30",
+      "end_time": "2026-12-08T12:19:32.636353+05:30",
+      "steps": 16,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T12:22:22.128308+05:30",
+      "end_time": "2026-12-08T12:24:02.128306+05:30",
+      "steps": 50,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T12:24:02.128306+05:30",
+      "end_time": "2026-12-08T12:24:45.496116+05:30",
+      "steps": 30,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T12:25:39.474560+05:30",
+      "end_time": "2026-12-08T12:26:39.474560+05:30",
+      "steps": 19,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T12:51:03.251821+05:30",
+      "end_time": "2026-12-08T12:54:19.251827+05:30",
+      "steps": 98,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T12:54:19.251827+05:30",
+      "end_time": "2026-12-08T12:55:21.819780+05:30",
+      "steps": 58,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T12:55:21.819780+05:30",
+      "end_time": "2026-12-08T12:55:59.091226+05:30",
+      "steps": 49,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T13:01:08.254241+05:30",
+      "end_time": "2026-12-08T13:02:08.254241+05:30",
+      "steps": 26,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T13:02:08.254241+05:30",
+      "end_time": "2026-12-08T13:02:37.500202+05:30",
+      "steps": 27,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T13:06:31.989074+05:30",
+      "end_time": "2026-12-08T13:07:31.989074+05:30",
+      "steps": 16,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T13:26:37.507380+05:30",
+      "end_time": "2026-12-08T13:27:37.507380+05:30",
+      "steps": 6,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T13:27:37.507380+05:30",
+      "end_time": "2026-12-08T13:28:17.851599+05:30",
+      "steps": 24,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T13:28:17.851599+05:30",
+      "end_time": "2026-12-08T13:28:47.101027+05:30",
+      "steps": 10,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T13:33:40.130009+05:30",
+      "end_time": "2026-12-08T13:34:40.130009+05:30",
+      "steps": 15,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T13:34:40.130009+05:30",
+      "end_time": "2026-12-08T13:35:16.240295+05:30",
+      "steps": 38,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T13:35:32.954313+05:30",
+      "end_time": "2026-12-08T13:36:40.954315+05:30",
+      "steps": 34,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T13:37:17.779439+05:30",
+      "end_time": "2026-12-08T13:38:17.779439+05:30",
+      "steps": 21,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T13:38:17.779439+05:30",
+      "end_time": "2026-12-08T13:38:44.013130+05:30",
+      "steps": 17,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T13:44:28.546684+05:30",
+      "end_time": "2026-12-08T13:45:28.546684+05:30",
+      "steps": 1,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T13:45:34.248405+05:30",
+      "end_time": "2026-12-08T13:46:34.248405+05:30",
+      "steps": 11,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T13:46:34.248405+05:30",
+      "end_time": "2026-12-08T13:46:48.357722+05:30",
+      "steps": 4,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T13:47:21.367470+05:30",
+      "end_time": "2026-12-08T13:48:47.367471+05:30",
+      "steps": 43,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T13:48:47.367471+05:30",
+      "end_time": "2026-12-08T13:49:51.724668+05:30",
+      "steps": 55,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T13:49:51.724668+05:30",
+      "end_time": "2026-12-08T13:50:22.223331+05:30",
+      "steps": 19,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T13:54:09.658558+05:30",
+      "end_time": "2026-12-08T13:55:21.658562+05:30",
+      "steps": 36,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T14:00:32.272299+05:30",
+      "end_time": "2026-12-08T14:01:32.272299+05:30",
+      "steps": 22,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T14:04:26.391718+05:30",
+      "end_time": "2026-12-08T14:05:26.391718+05:30",
+      "steps": 23,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T14:05:26.391718+05:30",
+      "end_time": "2026-12-08T14:05:58.665863+05:30",
+      "steps": 46,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T14:05:58.665863+05:30",
+      "end_time": "2026-12-08T14:06:51.109907+05:30",
+      "steps": 9,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T14:11:57.045362+05:30",
+      "end_time": "2026-12-08T14:12:57.045362+05:30",
+      "steps": 9,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T14:15:36.426437+05:30",
+      "end_time": "2026-12-08T14:18:24.426433+05:30",
+      "steps": 84,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T14:18:24.426433+05:30",
+      "end_time": "2026-12-08T14:19:24.713644+05:30",
+      "steps": 72,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T14:19:24.713644+05:30",
+      "end_time": "2026-12-08T14:20:25.203583+05:30",
+      "steps": 102,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T14:20:25.203583+05:30",
+      "end_time": "2026-12-08T14:21:25.723869+05:30",
+      "steps": 104,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T14:21:25.723869+05:30",
+      "end_time": "2026-12-08T14:21:58.012151+05:30",
+      "steps": 30,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T14:22:53.991736+05:30",
+      "end_time": "2026-12-08T14:23:53.991736+05:30",
+      "steps": 7,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T14:38:25.264544+05:30",
+      "end_time": "2026-12-08T14:39:25.264544+05:30",
+      "steps": 17,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T14:39:25.264544+05:30",
+      "end_time": "2026-12-08T14:39:33.332752+05:30",
+      "steps": 13,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T14:40:33.351274+05:30",
+      "end_time": "2026-12-08T14:41:43.351275+05:30",
+      "steps": 35,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T14:41:43.351275+05:30",
+      "end_time": "2026-12-08T14:42:08.466944+05:30",
+      "steps": 21,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T14:42:08.466944+05:30",
+      "end_time": "2026-12-08T14:43:09.910814+05:30",
+      "steps": 81,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T14:43:09.910814+05:30",
+      "end_time": "2026-12-08T14:43:29.361534+05:30",
+      "steps": 29,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T14:43:29.361534+05:30",
+      "end_time": "2026-12-08T14:43:50.449857+05:30",
+      "steps": 36,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T14:43:50.449857+05:30",
+      "end_time": "2026-12-08T14:44:10.632014+05:30",
+      "steps": 34,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T14:44:10.632014+05:30",
+      "end_time": "2026-12-08T14:44:29.793022+05:30",
+      "steps": 32,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T14:44:29.793022+05:30",
+      "end_time": "2026-12-08T14:44:50.973321+05:30",
+      "steps": 36,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T14:44:50.973321+05:30",
+      "end_time": "2026-12-08T14:45:11.116604+05:30",
+      "steps": 29,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T14:45:11.116604+05:30",
+      "end_time": "2026-12-08T14:45:40.366184+05:30",
+      "steps": 39,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T14:45:45.933861+05:30",
+      "end_time": "2026-12-08T14:46:45.933861+05:30",
+      "steps": 2,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T14:49:49.056000+05:30",
+      "end_time": "2026-12-08T14:49:55.303381+05:30",
+      "steps": 1,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T14:49:55.303381+05:30",
+      "end_time": "2026-12-08T14:51:55.204958+05:30",
+      "steps": 111,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T14:51:55.204958+05:30",
+      "end_time": "2026-12-08T14:53:04.311048+05:30",
+      "steps": 51,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T14:53:04.311048+05:30",
+      "end_time": "2026-12-08T14:53:26.209006+05:30",
+      "steps": 12,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T15:11:49.174741+05:30",
+      "end_time": "2026-12-08T15:47:27.174936+05:30",
+      "steps": 1069,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T15:47:51.440141+05:30",
+      "end_time": "2026-12-08T15:52:17.440149+05:30",
+      "steps": 133,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T15:52:17.440149+05:30",
+      "end_time": "2026-12-08T15:53:47.187835+05:30",
+      "steps": 59,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T15:53:47.187835+05:30",
+      "end_time": "2026-12-08T15:54:26.515939+05:30",
+      "steps": 72,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T15:54:51.245125+05:30",
+      "end_time": "2026-12-08T15:55:55.245129+05:30",
+      "steps": 32,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T15:55:55.245129+05:30",
+      "end_time": "2026-12-08T15:55:56.253522+05:30",
+      "steps": 2,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T15:55:56.253522+05:30",
+      "end_time": "2026-12-08T15:56:45.664862+05:30",
+      "steps": 97,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T15:57:05.579541+05:30",
+      "end_time": "2026-12-08T15:58:35.579540+05:30",
+      "steps": 45,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T16:01:36.599187+05:30",
+      "end_time": "2026-12-08T16:02:36.599187+05:30",
+      "steps": 21,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T16:02:36.599187+05:30",
+      "end_time": "2026-12-08T16:02:38.616901+05:30",
+      "steps": 4,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T16:02:38.616901+05:30",
+      "end_time": "2026-12-08T16:03:26.014605+05:30",
+      "steps": 82,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T16:03:26.014605+05:30",
+      "end_time": "2026-12-08T16:03:43.147578+05:30",
+      "steps": 33,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T16:03:43.147578+05:30",
+      "end_time": "2026-12-08T16:04:44.504953+05:30",
+      "steps": 56,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T16:04:44.504953+05:30",
+      "end_time": "2026-12-08T16:05:12.707625+05:30",
+      "steps": 32,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T16:05:12.707625+05:30",
+      "end_time": "2026-12-08T16:05:14.724660+05:30",
+      "steps": 4,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T16:05:14.724660+05:30",
+      "end_time": "2026-12-08T16:06:01.113518+05:30",
+      "steps": 76,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T16:06:01.113518+05:30",
+      "end_time": "2026-12-08T16:06:12.196598+05:30",
+      "steps": 19,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T16:07:23.241797+05:30",
+      "end_time": "2026-12-08T16:10:17.241810+05:30",
+      "steps": 87,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T16:11:17.252188+05:30",
+      "end_time": "2026-12-08T16:12:17.252188+05:30",
+      "steps": 12,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T16:16:27.553286+05:30",
+      "end_time": "2026-12-08T16:17:27.553286+05:30",
+      "steps": 25,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T16:17:59.739208+05:30",
+      "end_time": "2026-12-08T16:19:49.739214+05:30",
+      "steps": 55,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T16:19:49.739214+05:30",
+      "end_time": "2026-12-08T16:20:18.923991+05:30",
+      "steps": 21,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T16:20:18.923991+05:30",
+      "end_time": "2026-12-08T16:21:01.318849+05:30",
+      "steps": 44,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T16:23:57.328057+05:30",
+      "end_time": "2026-12-08T16:24:57.328057+05:30",
+      "steps": 1,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T16:52:09.581268+05:30",
+      "end_time": "2026-12-08T16:53:09.581268+05:30",
+      "steps": 21,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T16:53:09.581268+05:30",
+      "end_time": "2026-12-08T16:54:11.069727+05:30",
+      "steps": 32,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T16:54:11.069727+05:30",
+      "end_time": "2026-12-08T16:55:13.785598+05:30",
+      "steps": 41,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T16:55:13.785598+05:30",
+      "end_time": "2026-12-08T16:56:16.218714+05:30",
+      "steps": 42,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T16:56:16.218714+05:30",
+      "end_time": "2026-12-08T16:56:42.461823+05:30",
+      "steps": 25,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T16:57:11.223065+05:30",
+      "end_time": "2026-12-08T16:58:11.223065+05:30",
+      "steps": 17,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T16:58:11.223065+05:30",
+      "end_time": "2026-12-08T16:58:19.292549+05:30",
+      "steps": 12,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T16:58:19.292549+05:30",
+      "end_time": "2026-12-08T16:58:53.577793+05:30",
+      "steps": 13,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:00:55.151249+05:30",
+      "end_time": "2026-12-08T17:01:55.151249+05:30",
+      "steps": 9,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:05:16.870271+05:30",
+      "end_time": "2026-12-08T17:06:16.870271+05:30",
+      "steps": 6,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:06:16.870271+05:30",
+      "end_time": "2026-12-08T17:07:06.951572+05:30",
+      "steps": 4,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:16:35.588224+05:30",
+      "end_time": "2026-12-08T17:17:35.588224+05:30",
+      "steps": 18,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:17:35.588224+05:30",
+      "end_time": "2026-12-08T17:18:25.024613+05:30",
+      "steps": 62,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:18:32.497419+05:30",
+      "end_time": "2026-12-08T17:19:32.497419+05:30",
+      "steps": 9,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:19:32.497419+05:30",
+      "end_time": "2026-12-08T17:21:12.359368+05:30",
+      "steps": 52,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:21:12.359368+05:30",
+      "end_time": "2026-12-08T17:22:12.466983+05:30",
+      "steps": 96,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:22:12.466983+05:30",
+      "end_time": "2026-12-08T17:23:12.996645+05:30",
+      "steps": 98,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:23:12.996645+05:30",
+      "end_time": "2026-12-08T17:24:14.524222+05:30",
+      "steps": 101,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:24:14.524222+05:30",
+      "end_time": "2026-12-08T17:25:14.025013+05:30",
+      "steps": 86,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:25:14.025013+05:30",
+      "end_time": "2026-12-08T17:25:37.253727+05:30",
+      "steps": 40,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:25:37.253727+05:30",
+      "end_time": "2026-12-08T17:26:15.581077+05:30",
+      "steps": 65,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:26:15.581077+05:30",
+      "end_time": "2026-12-08T17:26:37.780442+05:30",
+      "steps": 38,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:26:37.780442+05:30",
+      "end_time": "2026-12-08T17:27:16.099534+05:30",
+      "steps": 67,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:27:16.099534+05:30",
+      "end_time": "2026-12-08T17:27:38.267190+05:30",
+      "steps": 38,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:27:38.267190+05:30",
+      "end_time": "2026-12-08T17:28:16.594129+05:30",
+      "steps": 66,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:28:16.594129+05:30",
+      "end_time": "2026-12-08T17:28:38.804085+05:30",
+      "steps": 38,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:28:38.804085+05:30",
+      "end_time": "2026-12-08T17:29:17.101613+05:30",
+      "steps": 66,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:29:17.101613+05:30",
+      "end_time": "2026-12-08T17:29:39.293860+05:30",
+      "steps": 38,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:29:39.293860+05:30",
+      "end_time": "2026-12-08T17:30:17.618986+05:30",
+      "steps": 65,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:30:17.618986+05:30",
+      "end_time": "2026-12-08T17:30:39.817684+05:30",
+      "steps": 35,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:30:39.817684+05:30",
+      "end_time": "2026-12-08T17:31:18.133195+05:30",
+      "steps": 61,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:31:18.133195+05:30",
+      "end_time": "2026-12-08T17:31:40.322155+05:30",
+      "steps": 38,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:31:40.322155+05:30",
+      "end_time": "2026-12-08T17:32:18.647326+05:30",
+      "steps": 51,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:32:18.647326+05:30",
+      "end_time": "2026-12-08T17:32:40.835702+05:30",
+      "steps": 17,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:32:40.835702+05:30",
+      "end_time": "2026-12-08T17:33:19.160943+05:30",
+      "steps": 59,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:33:19.160943+05:30",
+      "end_time": "2026-12-08T17:33:43.224630+05:30",
+      "steps": 44,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:33:43.224630+05:30",
+      "end_time": "2026-12-08T17:34:19.553123+05:30",
+      "steps": 62,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:34:19.553123+05:30",
+      "end_time": "2026-12-08T17:34:43.758980+05:30",
+      "steps": 40,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:34:43.758980+05:30",
+      "end_time": "2026-12-08T17:35:20.065989+05:30",
+      "steps": 59,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:35:20.065989+05:30",
+      "end_time": "2026-12-08T17:35:43.624541+05:30",
+      "steps": 38,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:35:43.624541+05:30",
+      "end_time": "2026-12-08T17:36:15.827716+05:30",
+      "steps": 27,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:36:15.827716+05:30",
+      "end_time": "2026-12-08T17:36:45.530715+05:30",
+      "steps": 13,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:36:45.530715+05:30",
+      "end_time": "2026-12-08T17:37:29.908738+05:30",
+      "steps": 66,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:37:29.908738+05:30",
+      "end_time": "2026-12-08T17:37:54.034984+05:30",
+      "steps": 14,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:37:54.034984+05:30",
+      "end_time": "2026-12-08T17:38:58.563139+05:30",
+      "steps": 82,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:38:58.563139+05:30",
+      "end_time": "2026-12-08T17:39:45.913528+05:30",
+      "steps": 74,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:39:45.913528+05:30",
+      "end_time": "2026-12-08T17:39:57.048263+05:30",
+      "steps": 20,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:39:57.048263+05:30",
+      "end_time": "2026-12-08T17:40:26.296014+05:30",
+      "steps": 50,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:40:26.296014+05:30",
+      "end_time": "2026-12-08T17:40:46.390522+05:30",
+      "steps": 18,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:40:46.390522+05:30",
+      "end_time": "2026-12-08T17:40:56.381302+05:30",
+      "steps": 8,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:40:56.381302+05:30",
+      "end_time": "2026-12-08T17:41:48.815011+05:30",
+      "steps": 84,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:41:48.815011+05:30",
+      "end_time": "2026-12-08T17:42:07.978030+05:30",
+      "steps": 37,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:42:07.978030+05:30",
+      "end_time": "2026-12-08T17:42:30.176698+05:30",
+      "steps": 42,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:42:30.176698+05:30",
+      "end_time": "2026-12-08T17:43:28.671393+05:30",
+      "steps": 114,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:43:28.671393+05:30",
+      "end_time": "2026-12-08T17:44:22.111952+05:30",
+      "steps": 101,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:44:22.111952+05:30",
+      "end_time": "2026-12-08T17:44:43.290221+05:30",
+      "steps": 41,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:44:43.290221+05:30",
+      "end_time": "2026-12-08T17:45:06.486379+05:30",
+      "steps": 42,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:45:06.486379+05:30",
+      "end_time": "2026-12-08T17:45:24.542607+05:30",
+      "steps": 23,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:45:24.542607+05:30",
+      "end_time": "2026-12-08T17:45:43.685140+05:30",
+      "steps": 25,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:45:43.685140+05:30",
+      "end_time": "2026-12-08T17:45:55.829469+05:30",
+      "steps": 12,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:45:55.829469+05:30",
+      "end_time": "2026-12-08T17:46:25.049538+05:30",
+      "steps": 12,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:46:25.049538+05:30",
+      "end_time": "2026-12-08T17:46:39.170395+05:30",
+      "steps": 22,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:46:39.170395+05:30",
+      "end_time": "2026-12-08T17:47:15.479483+05:30",
+      "steps": 10,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:47:15.479483+05:30",
+      "end_time": "2026-12-08T17:47:38.667842+05:30",
+      "steps": 20,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:47:38.667842+05:30",
+      "end_time": "2026-12-08T17:47:54.805442+05:30",
+      "steps": 24,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:47:54.805442+05:30",
+      "end_time": "2026-12-08T17:48:11.961646+05:30",
+      "steps": 14,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:48:52.669892+05:30",
+      "end_time": "2026-12-08T17:49:52.669892+05:30",
+      "steps": 8,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:52:20.602910+05:30",
+      "end_time": "2026-12-08T17:53:20.602910+05:30",
+      "steps": 7,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:53:39.373582+05:30",
+      "end_time": "2026-12-08T17:55:39.373586+05:30",
+      "steps": 60,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:55:50.060032+05:30",
+      "end_time": "2026-12-08T17:57:00.060033+05:30",
+      "steps": 35,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:57:02.583862+05:30",
+      "end_time": "2026-12-08T17:58:02.583862+05:30",
+      "steps": 4,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T17:58:02.583862+05:30",
+      "end_time": "2026-12-08T17:59:11.025235+05:30",
+      "steps": 48,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T18:00:28.177900+05:30",
+      "end_time": "2026-12-08T18:01:28.177900+05:30",
+      "steps": 7,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T18:01:28.177900+05:30",
+      "end_time": "2026-12-08T18:01:34.229130+05:30",
+      "steps": 8,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T18:01:34.229130+05:30",
+      "end_time": "2026-12-08T18:02:31.073882+05:30",
+      "steps": 76,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T18:02:31.073882+05:30",
+      "end_time": "2026-12-08T18:02:36.116820+05:30",
+      "steps": 10,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T18:02:36.116820+05:30",
+      "end_time": "2026-12-08T18:03:39.404515+05:30",
+      "steps": 77,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T18:03:39.404515+05:30",
+      "end_time": "2026-12-08T18:03:50.500021+05:30",
+      "steps": 13,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T18:03:50.500021+05:30",
+      "end_time": "2026-12-08T18:05:08.157667+05:30",
+      "steps": 65,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T18:05:08.157667+05:30",
+      "end_time": "2026-12-08T18:05:20.257836+05:30",
+      "steps": 18,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T18:05:20.257836+05:30",
+      "end_time": "2026-12-08T18:06:18.750057+05:30",
+      "steps": 62,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T18:06:18.750057+05:30",
+      "end_time": "2026-12-08T18:06:32.869169+05:30",
+      "steps": 20,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T18:06:32.869169+05:30",
+      "end_time": "2026-12-08T18:07:09.174722+05:30",
+      "steps": 48,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T18:07:09.174722+05:30",
+      "end_time": "2026-12-08T18:07:34.237089+05:30",
+      "steps": 28,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T18:07:34.237089+05:30",
+      "end_time": "2026-12-08T18:08:19.571175+05:30",
+      "steps": 66,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T18:08:19.571175+05:30",
+      "end_time": "2026-12-08T18:08:40.749320+05:30",
+      "steps": 38,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T18:08:40.749320+05:30",
+      "end_time": "2026-12-08T18:09:26.566537+05:30",
+      "steps": 20,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T18:18:46.213019+05:30",
+      "end_time": "2026-12-08T18:19:48.213020+05:30",
+      "steps": 31,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T18:20:02.072109+05:30",
+      "end_time": "2026-12-08T18:21:02.072109+05:30",
+      "steps": 25,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T18:21:02.072109+05:30",
+      "end_time": "2026-12-08T18:21:54.478829+05:30",
+      "steps": 35,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T18:21:54.478829+05:30",
+      "end_time": "2026-12-08T18:22:15.700227+05:30",
+      "steps": 4,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T18:40:12.183377+05:30",
+      "end_time": "2026-12-08T18:41:12.183377+05:30",
+      "steps": 7,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T18:47:50.231318+05:30",
+      "end_time": "2026-12-08T18:48:50.231318+05:30",
+      "steps": 9,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T18:50:04.350841+05:30",
+      "end_time": "2026-12-08T18:51:04.350841+05:30",
+      "steps": 10,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T18:54:25.910668+05:30",
+      "end_time": "2026-12-08T18:56:07.910677+05:30",
+      "steps": 51,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T18:56:07.910677+05:30",
+      "end_time": "2026-12-08T18:56:43.209754+05:30",
+      "steps": 30,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T18:56:43.209754+05:30",
+      "end_time": "2026-12-08T18:58:04.891335+05:30",
+      "steps": 94,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T18:58:04.891335+05:30",
+      "end_time": "2026-12-08T18:58:43.225013+05:30",
+      "steps": 52,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T18:58:43.225013+05:30",
+      "end_time": "2026-12-08T18:58:44.233518+05:30",
+      "steps": 1,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T18:58:44.233518+05:30",
+      "end_time": "2026-12-08T18:59:30.615255+05:30",
+      "steps": 24,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T18:59:30.615255+05:30",
+      "end_time": "2026-12-08T19:00:10.967704+05:30",
+      "steps": 15,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:00:10.967704+05:30",
+      "end_time": "2026-12-08T19:00:32.974289+05:30",
+      "steps": 29,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:00:32.974289+05:30",
+      "end_time": "2026-12-08T19:01:01.213747+05:30",
+      "steps": 11,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:01:01.213747+05:30",
+      "end_time": "2026-12-08T19:01:29.457542+05:30",
+      "steps": 5,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:07:47.049106+05:30",
+      "end_time": "2026-12-08T19:10:29.049117+05:30",
+      "steps": 81,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:10:29.049117+05:30",
+      "end_time": "2026-12-08T19:11:27.547223+05:30",
+      "steps": 84,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:11:27.547223+05:30",
+      "end_time": "2026-12-08T19:12:19.993969+05:30",
+      "steps": 59,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:12:19.993969+05:30",
+      "end_time": "2026-12-08T19:13:29.587505+05:30",
+      "steps": 59,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:13:29.587505+05:30",
+      "end_time": "2026-12-08T19:14:31.119249+05:30",
+      "steps": 62,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:14:31.119249+05:30",
+      "end_time": "2026-12-08T19:15:31.884680+05:30",
+      "steps": 75,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:15:31.884680+05:30",
+      "end_time": "2026-12-08T19:16:01.183054+05:30",
+      "steps": 34,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:16:01.183054+05:30",
+      "end_time": "2026-12-08T19:16:02.201704+05:30",
+      "steps": 2,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:16:02.201704+05:30",
+      "end_time": "2026-12-08T19:16:32.459010+05:30",
+      "steps": 41,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:16:32.459010+05:30",
+      "end_time": "2026-12-08T19:17:01.707635+05:30",
+      "steps": 43,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:17:01.707635+05:30",
+      "end_time": "2026-12-08T19:17:30.531953+05:30",
+      "steps": 39,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:17:30.531953+05:30",
+      "end_time": "2026-12-08T19:18:00.788044+05:30",
+      "steps": 41,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:18:00.788044+05:30",
+      "end_time": "2026-12-08T19:18:30.428696+05:30",
+      "steps": 39,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:18:30.428696+05:30",
+      "end_time": "2026-12-08T19:19:00.677911+05:30",
+      "steps": 20,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:19:00.677911+05:30",
+      "end_time": "2026-12-08T19:19:03.703734+05:30",
+      "steps": 3,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:19:03.703734+05:30",
+      "end_time": "2026-12-08T19:19:52.125685+05:30",
+      "steps": 74,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:19:52.125685+05:30",
+      "end_time": "2026-12-08T19:20:04.228405+05:30",
+      "steps": 13,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:20:04.228405+05:30",
+      "end_time": "2026-12-08T19:20:52.638929+05:30",
+      "steps": 25,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:20:52.638929+05:30",
+      "end_time": "2026-12-08T19:21:04.741559+05:30",
+      "steps": 10,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:22:01.618900+05:30",
+      "end_time": "2026-12-08T19:23:01.618900+05:30",
+      "steps": 15,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:23:01.618900+05:30",
+      "end_time": "2026-12-08T19:23:09.686860+05:30",
+      "steps": 1,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:23:09.686860+05:30",
+      "end_time": "2026-12-08T19:23:49.989766+05:30",
+      "steps": 3,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:23:50.510283+05:30",
+      "end_time": "2026-12-08T19:24:50.510283+05:30",
+      "steps": 8,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:24:50.510283+05:30",
+      "end_time": "2026-12-08T19:25:29.821723+05:30",
+      "steps": 23,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:26:30.911411+05:30",
+      "end_time": "2026-12-08T19:27:40.911412+05:30",
+      "steps": 35,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:27:40.911412+05:30",
+      "end_time": "2026-12-08T19:27:54.023419+05:30",
+      "steps": 3,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:29:50.288376+05:30",
+      "end_time": "2026-12-08T19:32:26.288370+05:30",
+      "steps": 78,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:32:26.288370+05:30",
+      "end_time": "2026-12-08T19:32:29.312624+05:30",
+      "steps": 6,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:32:29.312624+05:30",
+      "end_time": "2026-12-08T19:33:30.613284+05:30",
+      "steps": 113,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:33:30.613284+05:30",
+      "end_time": "2026-12-08T19:33:34.647078+05:30",
+      "steps": 8,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:33:34.647078+05:30",
+      "end_time": "2026-12-08T19:34:31.139170+05:30",
+      "steps": 110,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:34:31.139170+05:30",
+      "end_time": "2026-12-08T19:34:35.174218+05:30",
+      "steps": 8,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:34:35.174218+05:30",
+      "end_time": "2026-12-08T19:35:31.659855+05:30",
+      "steps": 108,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:35:31.659855+05:30",
+      "end_time": "2026-12-08T19:35:34.685363+05:30",
+      "steps": 6,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:35:34.685363+05:30",
+      "end_time": "2026-12-08T19:36:32.182957+05:30",
+      "steps": 112,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:36:32.182957+05:30",
+      "end_time": "2026-12-08T19:36:35.208534+05:30",
+      "steps": 6,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:36:35.208534+05:30",
+      "end_time": "2026-12-08T19:37:32.702133+05:30",
+      "steps": 111,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:37:32.702133+05:30",
+      "end_time": "2026-12-08T19:37:35.727415+05:30",
+      "steps": 6,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:37:35.727415+05:30",
+      "end_time": "2026-12-08T19:38:33.195807+05:30",
+      "steps": 105,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:38:33.195807+05:30",
+      "end_time": "2026-12-08T19:38:36.221490+05:30",
+      "steps": 7,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:38:36.221490+05:30",
+      "end_time": "2026-12-08T19:39:34.273485+05:30",
+      "steps": 110,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:39:34.273485+05:30",
+      "end_time": "2026-12-08T19:39:36.291028+05:30",
+      "steps": 4,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:39:36.291028+05:30",
+      "end_time": "2026-12-08T19:40:34.594529+05:30",
+      "steps": 105,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:40:34.594529+05:30",
+      "end_time": "2026-12-08T19:40:45.688636+05:30",
+      "steps": 22,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:40:45.688636+05:30",
+      "end_time": "2026-12-08T19:41:34.975376+05:30",
+      "steps": 92,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:41:34.975376+05:30",
+      "end_time": "2026-12-08T19:41:46.029034+05:30",
+      "steps": 22,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:41:46.029034+05:30",
+      "end_time": "2026-12-08T19:42:35.457470+05:30",
+      "steps": 91,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:42:35.457470+05:30",
+      "end_time": "2026-12-08T19:42:46.549622+05:30",
+      "steps": 20,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:42:46.549622+05:30",
+      "end_time": "2026-12-08T19:43:35.704221+05:30",
+      "steps": 81,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:43:35.704221+05:30",
+      "end_time": "2026-12-08T19:43:46.807907+05:30",
+      "steps": 20,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:43:46.807907+05:30",
+      "end_time": "2026-12-08T19:44:25.757411+05:30",
+      "steps": 40,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:44:25.757411+05:30",
+      "end_time": "2026-12-08T19:45:13.158279+05:30",
+      "steps": 17,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:47:25.798415+05:30",
+      "end_time": "2026-12-08T19:48:25.798415+05:30",
+      "steps": 25,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T19:50:33.831921+05:30",
+      "end_time": "2026-12-08T19:51:33.831921+05:30",
+      "steps": 4,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T20:07:59.349014+05:30",
+      "end_time": "2026-12-08T20:08:59.349014+05:30",
+      "steps": 12,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T20:08:59.349014+05:30",
+      "end_time": "2026-12-08T20:09:45.740157+05:30",
+      "steps": 27,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T20:09:45.740157+05:30",
+      "end_time": "2026-12-08T20:10:56.336938+05:30",
+      "steps": 139,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T20:10:56.336938+05:30",
+      "end_time": "2026-12-08T20:11:38.694290+05:30",
+      "steps": 81,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T20:11:38.694290+05:30",
+      "end_time": "2026-12-08T20:11:53.821792+05:30",
+      "steps": 29,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T20:11:53.821792+05:30",
+      "end_time": "2026-12-08T20:12:27.992298+05:30",
+      "steps": 54,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T20:12:27.992298+05:30",
+      "end_time": "2026-12-08T20:12:54.675848+05:30",
+      "steps": 38,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T20:12:54.675848+05:30",
+      "end_time": "2026-12-08T20:13:28.579289+05:30",
+      "steps": 58,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T20:13:28.579289+05:30",
+      "end_time": "2026-12-08T20:13:55.514436+05:30",
+      "steps": 51,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T20:13:55.514436+05:30",
+      "end_time": "2026-12-08T20:14:29.052095+05:30",
+      "steps": 58,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T20:14:29.052095+05:30",
+      "end_time": "2026-12-08T20:14:56.322753+05:30",
+      "steps": 51,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T20:14:56.322753+05:30",
+      "end_time": "2026-12-08T20:15:29.004026+05:30",
+      "steps": 60,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T20:15:29.004026+05:30",
+      "end_time": "2026-12-08T20:15:56.251699+05:30",
+      "steps": 41,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T20:15:56.251699+05:30",
+      "end_time": "2026-12-08T20:16:29.524431+05:30",
+      "steps": 54,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T20:16:29.524431+05:30",
+      "end_time": "2026-12-08T20:16:56.757525+05:30",
+      "steps": 47,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T20:16:56.757525+05:30",
+      "end_time": "2026-12-08T20:17:30.043777+05:30",
+      "steps": 58,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T20:17:30.043777+05:30",
+      "end_time": "2026-12-08T20:17:57.274418+05:30",
+      "steps": 49,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T20:17:57.274418+05:30",
+      "end_time": "2026-12-08T20:18:30.558964+05:30",
+      "steps": 59,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T20:18:30.558964+05:30",
+      "end_time": "2026-12-08T20:18:57.792144+05:30",
+      "steps": 48,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T20:18:57.792144+05:30",
+      "end_time": "2026-12-08T20:19:31.076312+05:30",
+      "steps": 59,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T20:19:31.076312+05:30",
+      "end_time": "2026-12-08T20:19:58.308167+05:30",
+      "steps": 48,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T20:19:58.308167+05:30",
+      "end_time": "2026-12-08T20:20:31.601841+05:30",
+      "steps": 57,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T20:20:31.601841+05:30",
+      "end_time": "2026-12-08T20:20:58.833455+05:30",
+      "steps": 46,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T20:20:58.833455+05:30",
+      "end_time": "2026-12-08T20:21:32.116447+05:30",
+      "steps": 55,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T20:21:32.116447+05:30",
+      "end_time": "2026-12-08T20:21:57.987061+05:30",
+      "steps": 44,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T20:21:57.987061+05:30",
+      "end_time": "2026-12-08T20:22:18.285175+05:30",
+      "steps": 24,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T20:22:18.285175+05:30",
+      "end_time": "2026-12-08T20:22:43.152407+05:30",
+      "steps": 18,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T20:22:43.152407+05:30",
+      "end_time": "2026-12-08T20:23:00.298327+05:30",
+      "steps": 24,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T20:31:12.592629+05:30",
+      "end_time": "2026-12-08T20:32:22.592630+05:30",
+      "steps": 35,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T20:32:22.592630+05:30",
+      "end_time": "2026-12-08T20:32:48.727384+05:30",
+      "steps": 40,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T20:34:09.890399+05:30",
+      "end_time": "2026-12-08T20:35:09.890399+05:30",
+      "steps": 5,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T20:53:32.027401+05:30",
+      "end_time": "2026-12-08T20:54:32.027403+05:30",
+      "steps": 30,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T20:55:03.757951+05:30",
+      "end_time": "2026-12-08T20:56:03.757951+05:30",
+      "steps": 28,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T20:56:05.396067+05:30",
+      "end_time": "2026-12-08T20:57:19.396074+05:30",
+      "steps": 37,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T20:57:19.396074+05:30",
+      "end_time": "2026-12-08T20:58:10.963645+05:30",
+      "steps": 10,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T20:58:10.963645+05:30",
+      "end_time": "2026-12-08T20:59:10.446749+05:30",
+      "steps": 13,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T21:07:02.862367+05:30",
+      "end_time": "2026-12-08T21:08:02.862367+05:30",
+      "steps": 9,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T21:08:02.862367+05:30",
+      "end_time": "2026-12-08T21:08:08.944701+05:30",
+      "steps": 4,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T21:11:37.929643+05:30",
+      "end_time": "2026-12-08T21:12:37.929643+05:30",
+      "steps": 9,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T21:12:55.963574+05:30",
+      "end_time": "2026-12-08T21:13:55.963574+05:30",
+      "steps": 14,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T21:14:06.575883+05:30",
+      "end_time": "2026-12-08T21:15:06.575883+05:30",
+      "steps": 8,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T21:15:21.562270+05:30",
+      "end_time": "2026-12-08T21:16:21.562270+05:30",
+      "steps": 19,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T21:16:21.562270+05:30",
+      "end_time": "2026-12-08T21:16:57.522512+05:30",
+      "steps": 14,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T21:17:30.354020+05:30",
+      "end_time": "2026-12-08T21:18:30.354020+05:30",
+      "steps": 21,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T21:18:30.354020+05:30",
+      "end_time": "2026-12-08T21:19:15.933908+05:30",
+      "steps": 14,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T21:19:33.834789+05:30",
+      "end_time": "2026-12-08T21:20:33.834789+05:30",
+      "steps": 20,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T21:22:42.404961+05:30",
+      "end_time": "2026-12-08T21:23:42.404961+05:30",
+      "steps": 27,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T21:23:42.404961+05:30",
+      "end_time": "2026-12-08T21:23:56.321230+05:30",
+      "steps": 13,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T21:35:50.547067+05:30",
+      "end_time": "2026-12-08T21:36:50.547067+05:30",
+      "steps": 7,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T21:42:48.922638+05:30",
+      "end_time": "2026-12-08T21:43:48.922638+05:30",
+      "steps": 5,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T21:43:55.509667+05:30",
+      "end_time": "2026-12-08T21:44:55.509667+05:30",
+      "steps": 8,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T21:53:58.658914+05:30",
+      "end_time": "2026-12-08T21:54:58.658914+05:30",
+      "steps": 8,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T21:55:07.399535+05:30",
+      "end_time": "2026-12-08T21:56:41.399540+05:30",
+      "steps": 47,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T21:56:41.399540+05:30",
+      "end_time": "2026-12-08T21:57:41.812180+05:30",
+      "steps": 99,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T21:57:41.812180+05:30",
+      "end_time": "2026-12-08T21:58:37.092665+05:30",
+      "steps": 80,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T21:58:37.092665+05:30",
+      "end_time": "2026-12-08T21:59:36.577836+05:30",
+      "steps": 31,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T21:59:36.577836+05:30",
+      "end_time": "2026-12-08T22:00:01.609882+05:30",
+      "steps": 17,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T22:55:14.149785+05:30",
+      "end_time": "2026-12-08T22:57:14.149789+05:30",
+      "steps": 60,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T22:57:14.149789+05:30",
+      "end_time": "2026-12-08T22:58:29.797868+05:30",
+      "steps": 48,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T22:58:29.797868+05:30",
+      "end_time": "2026-12-08T22:58:42.908790+05:30",
+      "steps": 11,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T22:58:42.908790+05:30",
+      "end_time": "2026-12-08T22:59:18.067974+05:30",
+      "steps": 9,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T22:59:18.067974+05:30",
+      "end_time": "2026-12-08T22:59:32.187643+05:30",
+      "steps": 1,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T23:27:55.998453+05:30",
+      "end_time": "2026-12-08T23:28:55.998453+05:30",
+      "steps": 10,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    },
+    {
+      "start_time": "2026-12-08T23:53:43.485694+05:30",
+      "end_time": "2026-12-08T23:54:43.485694+05:30",
+      "steps": 6,
+      "source": "Google Fit derived Realme RMX5061 step stream"
+    }
+  ]
+}

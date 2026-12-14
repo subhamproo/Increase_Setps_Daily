@@ -1,0 +1,341 @@
+package com.gfit.health
+
+import android.content.Intent
+import android.os.Bundle
+import android.view.Gravity
+import android.widget.Button
+import android.widget.LinearLayout
+import android.widget.ScrollView
+import android.widget.TextView
+import androidx.activity.ComponentActivity
+import androidx.health.connect.client.HealthConnectClient
+import androidx.health.connect.client.PermissionController
+import androidx.health.connect.client.permission.HealthPermission
+import androidx.health.connect.client.records.StepsRecord
+import androidx.health.connect.client.records.metadata.Device
+import androidx.health.connect.client.records.metadata.Metadata
+import androidx.health.connect.client.request.ReadRecordsRequest
+import androidx.health.connect.client.time.TimeRangeFilter
+import androidx.lifecycle.lifecycleScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+import org.json.JSONObject
+import java.security.MessageDigest
+import java.time.Instant
+import java.time.LocalDate
+import java.time.OffsetDateTime
+import java.time.ZoneId
+import java.time.ZoneOffset
+import java.time.temporal.ChronoUnit
+import java.util.Random
+
+class MainActivity : ComponentActivity() {
+
+    private lateinit var status: TextView
+    private lateinit var client: HealthConnectClient
+    private var generatedRecords: List<GeneratedRecord>? = null
+
+    // 3-day sensor library — app randomly picks one per Generate press
+    private val TEMPLATES = listOf(
+        "realme_google_fit_steps_2026-12-07.json",  // 589 records, 22 554 steps
+        "realme_google_fit_steps_2026-12-08.json",  // 474 records, 18 235 steps
+        "realme_google_fit_steps_2026-12-09.json"   // 230 records,  9 282 steps
+    )
+
+    private val requiredPermissions = setOf(
+        HealthPermission.getReadPermission(StepsRecord::class),
+        HealthPermission.getWritePermission(StepsRecord::class)
+    )
+
+    private val permissionLauncher = registerForActivityResult(
+        PermissionController.createRequestPermissionResultContract()
+    ) { granted ->
+        if (granted.containsAll(requiredPermissions))
+            status.text = "✓ Permissions granted. Tap Generate."
+        else
+            status.text = "✗ Denied. Open Health Connect → allow Read + Write steps."
+    }
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        buildUi()
+        if (HealthConnectClient.getSdkStatus(this) != HealthConnectClient.SDK_AVAILABLE) {
+            status.text = "Health Connect not available."; return
+        }
+        client = HealthConnectClient.getOrCreate(this)
+        val today = LocalDate.now(ZoneId.of("Asia/Kolkata"))
+        status.text = "Fit · Ready · $today\n" +
+                "Library: 3 real sensor days (Dec 7/8/9)\n" +
+                "1→Grant  2→Generate  3→Push  4→Verify  5→Delete"
+    }
+
+    // ── UI ────────────────────────────────────────────────────────────────────
+
+    private fun buildUi() {
+        val root = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            setPadding(28, 48, 28, 32)
+            gravity = Gravity.TOP
+        }
+        status = TextView(this).apply { textSize = 15f; setPadding(0, 8, 0, 20) }
+        for (v in listOf<android.view.View>(
+            status,
+            btn("1 · Grant Health Connect Access") { requestAccess() },
+            btn("2 · Generate Today's Data")        { generateTodayData() },
+            btn("3 · Push to Health Connect")       { pushToHealthConnect() },
+            btn("4 · Verify Records")               { verifyRecords() },
+            btn("5 · Delete MY Today's Records")    { deleteTodayRecords() },
+            btn("Open Health Connect") {
+                runCatching {
+                    startActivity(Intent("androidx.health.ACTION_HEALTH_CONNECT_SETTINGS"))
+                }.onFailure { startActivity(Intent(android.provider.Settings.ACTION_SETTINGS)) }
+            }
+        )) root.addView(v)
+        setContentView(ScrollView(this).apply { addView(root) })
+    }
+
+    private fun btn(label: String, onClick: () -> Unit) =
+        Button(this).apply { text = label; setOnClickListener { onClick() } }
+
+    // ── 1. Grant ─────────────────────────────────────────────────────────────
+
+    private fun requestAccess() {
+        lifecycleScope.launch {
+            runCatching {
+                val g = client.permissionController.getGrantedPermissions()
+                if (g.containsAll(requiredPermissions)) status.text = "✓ Already granted."
+                else permissionLauncher.launch(requiredPermissions)
+            }.onFailure { status.text = "Error: ${it.message}" }
+        }
+    }
+
+    // ── 2. Generate ───────────────────────────────────────────────────────────
+
+    private data class GeneratedRecord(
+        val start: Instant, val end: Instant,
+        val startOffset: ZoneOffset, val endOffset: ZoneOffset,
+        val steps: Long, val clientId: String
+    )
+
+    private fun generateTodayData() {
+        lifecycleScope.launch {
+            status.text = "Building today's data…"
+            runCatching {
+                val records = withContext(Dispatchers.IO) { buildTodayRecords() }
+                generatedRecords = records
+                val total = records.sumOf { it.steps }
+                val today = LocalDate.now(ZoneId.of("Asia/Kolkata"))
+                status.text = "✓ $today · ${records.size} records · $total steps\nTap Push to write."
+            }.onFailure { status.text = "Generate failed: ${it.javaClass.simpleName}: ${it.message}" }
+        }
+    }
+
+    private fun buildTodayRecords(): List<GeneratedRecord> {
+        val rng   = Random(System.nanoTime())
+        val today = LocalDate.now(ZoneId.of("Asia/Kolkata"))
+        val zone  = ZoneId.of("Asia/Kolkata")
+
+        // ── Random target: 10 000 – 19 999 steps ─────────────────────────────
+        val targetSteps = 10_000L + rng.nextInt(10_000)
+
+        // ── Random template from 3-day library ───────────────────────────────
+        val templateFile = TEMPLATES[rng.nextInt(TEMPLATES.size)]
+        val json  = JSONObject(assets.open(templateFile).bufferedReader().use { it.readText() })
+        val array = json.getJSONArray("records")
+        val templateDate = LocalDate.parse(json.getString("date"))
+
+        data class T(val s: OffsetDateTime, val e: OffsetDateTime, val steps: Long)
+        val tmpl = ArrayList<T>(array.length())
+        for (i in 0 until array.length()) {
+            val o = array.getJSONObject(i)
+            tmpl += T(
+                OffsetDateTime.parse(o.getString("start_time")),
+                OffsetDateTime.parse(o.getString("end_time")),
+                o.getLong("steps")
+            )
+        }
+
+        // ── Date shift: template date → today ────────────────────────────────
+        val dayShiftSec = ChronoUnit.SECONDS.between(
+            templateDate.atStartOfDay(zone),
+            today.atStartOfDay(zone)
+        )
+
+        // ── ±45 min random daily jitter (uniform across all records) ─────────
+        val jitterSec = (rng.nextInt(5401) - 2700).toLong()
+        val totalShift = dayShiftSec + jitterSec
+
+        // ── Filter to records that fall within today and are in the past ──────
+        // HC hard-rejects future timestamps. Dec 7/8 span 24 h so there are
+        // always past records available. Dec 9 ends at 15:19 so the same logic
+        // also covers it (earlier pullback if opened before the template window).
+        val todayMidnight = today.atStartOfDay(zone).toInstant()
+        val cutoff        = Instant.now().minusSeconds(120) // 2 min buffer before now
+
+        // Apply shift and keep only records within today and already in the past
+        data class Shifted(
+            val s: Instant, val e: Instant,
+            val sOff: ZoneOffset, val eOff: ZoneOffset,
+            val steps: Long
+        )
+
+        fun applyShift(shiftSec: Long): List<Shifted> = tmpl.map { t ->
+            Shifted(
+                t.s.toInstant().plusSeconds(shiftSec),
+                t.e.toInstant().plusSeconds(shiftSec),
+                t.s.offset, t.e.offset, t.steps
+            )
+        }.filter { it.s >= todayMidnight && it.s < cutoff }
+
+        var pastRecords = applyShift(totalShift)
+
+        // If jitter pushed records before midnight (rare with Dec 7/8), retry with 0 jitter
+        if (pastRecords.size < 20) {
+            pastRecords = applyShift(dayShiftSec)
+        }
+
+        // Absolute fallback: shift last record to end at cutoff, use whatever fits today
+        if (pastRecords.size < 5) {
+            val lastEnd = tmpl.last().e.toInstant().plusSeconds(dayShiftSec)
+            val pullback = if (lastEnd > cutoff) ChronoUnit.SECONDS.between(cutoff, lastEnd) else 0L
+            pastRecords = applyShift(dayShiftSec - pullback)
+        }
+
+        // If still empty (shouldn't happen), use first 10 records placed in early morning
+        val records = pastRecords.ifEmpty {
+            val earlyOffset = dayShiftSec - ChronoUnit.SECONDS.between(
+                todayMidnight, tmpl.first().s.toInstant().plusSeconds(dayShiftSec)
+            )
+            applyShift(earlyOffset).take(10).ifEmpty {
+                listOf(Shifted(todayMidnight.plusSeconds(60),
+                               todayMidnight.plusSeconds(120),
+                               tmpl.first().s.offset, tmpl.first().e.offset, targetSteps))
+            }
+        }
+
+        // ── Scale steps proportionally to target ──────────────────────────────
+        val filteredTotal = records.sumOf { it.steps }.coerceAtLeast(1L)
+        val scale         = targetSteps.toDouble() / filteredTotal
+        val token         = System.nanoTime()
+
+        var assigned = 0L
+        val result = ArrayList<GeneratedRecord>(records.size)
+        records.forEachIndexed { idx, r ->
+            val scaledSteps = if (idx == records.lastIndex)
+                (targetSteps - assigned).coerceAtLeast(1L)
+            else
+                (r.steps * scale).toLong().coerceAtLeast(1L).also { assigned += it }
+            val id = "fit-$today-" + sha256("$token|$idx|${r.s}|$scaledSteps").take(36)
+            result += GeneratedRecord(r.s, r.e, r.sOff, r.eOff, scaledSteps, id)
+        }
+        return result
+    }
+
+    // ── 3. Push ───────────────────────────────────────────────────────────────
+
+    private fun pushToHealthConnect() {
+        val records = generatedRecords ?: run {
+            status.text = "Nothing to push — tap Generate first."; return
+        }
+        lifecycleScope.launch {
+            runCatching {
+                val g = client.permissionController.getGrantedPermissions()
+                if (!g.containsAll(requiredPermissions)) {
+                    status.text = "Grant permissions first."
+                    permissionLauncher.launch(requiredPermissions); return@launch
+                }
+                status.text = "Pushing ${records.size} records…"
+                var inserted = 0
+                records.chunked(50).forEach { chunk ->
+                    client.insertRecords(chunk.map { r ->
+                        StepsRecord(
+                            count = r.steps, startTime = r.start, endTime = r.end,
+                            startZoneOffset = r.startOffset, endZoneOffset = r.endOffset,
+                            metadata = Metadata.autoRecorded(
+                                device = Device(
+                                    manufacturer = "realme", model = "RMX5061",
+                                    type = Device.TYPE_PHONE
+                                ),
+                                clientRecordId = r.clientId, clientRecordVersion = 1L
+                            )
+                        )
+                    })
+                    inserted += chunk.size
+                    status.text = "Pushing… $inserted / ${records.size}"
+                }
+                val total = records.sumOf { it.steps }
+                val today = LocalDate.now(ZoneId.of("Asia/Kolkata"))
+                status.text = "✓ Done · $today\n${records.size} records · $total steps\nShows as 'Fit' in Health Connect."
+            }.onFailure { status.text = "Push failed: ${it.javaClass.simpleName}: ${it.message}" }
+        }
+    }
+
+    // ── 4. Verify ─────────────────────────────────────────────────────────────
+
+    private fun verifyRecords() {
+        lifecycleScope.launch {
+            runCatching {
+                val g = client.permissionController.getGrantedPermissions()
+                if (!g.containsAll(requiredPermissions)) {
+                    status.text = "Grant permissions first."; return@launch
+                }
+                val today = LocalDate.now(ZoneId.of("Asia/Kolkata"))
+                val zone  = ZoneId.of("Asia/Kolkata")
+                val resp  = client.readRecords(ReadRecordsRequest(StepsRecord::class,
+                    TimeRangeFilter.between(
+                        today.atStartOfDay(zone).toInstant(),
+                        today.plusDays(1).atStartOfDay(zone).toInstant()
+                    )))
+                val own    = resp.records.filter { it.metadata.dataOrigin.packageName == packageName }
+                val ownSum = own.sumOf { it.count }
+                val allSum = resp.records.sumOf { it.count }
+                val sources = resp.records
+                    .groupBy { it.metadata.dataOrigin.packageName }
+                    .entries.joinToString("\n") { (pkg, recs) ->
+                        "  ${pkg.substringAfterLast('.')}: ${recs.sumOf { it.count }} steps"
+                    }
+                status.text = "Verify · $today\n" +
+                        "Fit (this app): ${own.size} records · $ownSum steps\n\n" +
+                        "All sources:\n$sources\n\nTotal: $allSum steps"
+            }.onFailure { status.text = "Verify failed: ${it.message}" }
+        }
+    }
+
+    // ── 5. Delete today's OWN records ────────────────────────────────────────
+
+    private fun deleteTodayRecords() {
+        lifecycleScope.launch {
+            runCatching {
+                val g = client.permissionController.getGrantedPermissions()
+                if (!g.containsAll(requiredPermissions)) {
+                    status.text = "Grant permissions first."; return@launch
+                }
+                val today = LocalDate.now(ZoneId.of("Asia/Kolkata"))
+                val zone  = ZoneId.of("Asia/Kolkata")
+                val resp  = client.readRecords(ReadRecordsRequest(StepsRecord::class,
+                    TimeRangeFilter.between(
+                        today.atStartOfDay(zone).toInstant(),
+                        today.plusDays(1).atStartOfDay(zone).toInstant()
+                    )))
+                val own = resp.records.filter { it.metadata.dataOrigin.packageName == packageName }
+                if (own.isEmpty()) {
+                    status.text = "No Fit records for $today."; return@launch
+                }
+                client.deleteRecords(StepsRecord::class,
+                    TimeRangeFilter.between(
+                        today.atStartOfDay(zone).toInstant(),
+                        today.plusDays(1).atStartOfDay(zone).toInstant()
+                    ))
+                status.text = "✓ Deleted ${own.size} records for $today.\nGenerate + Push again for a fresh push."
+            }.onFailure { status.text = "Delete failed: ${it.message}" }
+        }
+    }
+
+    // ── Util ──────────────────────────────────────────────────────────────────
+
+    private fun sha256(v: String): String =
+        MessageDigest.getInstance("SHA-256")
+            .digest(v.toByteArray(Charsets.UTF_8))
+            .joinToString("") { "%02x".format(it) }
+}

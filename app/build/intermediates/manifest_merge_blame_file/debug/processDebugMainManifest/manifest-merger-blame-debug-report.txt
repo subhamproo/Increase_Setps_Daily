@@ -1,0 +1,167 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.gfit.health"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="28"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.health.READ_STEPS" />
+11-->/home/subhampro/Downloads/RESTORE HEALTH/StepRestore9282-src/StepRestore9282/app/src/main/AndroidManifest.xml:3:5-76
+11-->/home/subhampro/Downloads/RESTORE HEALTH/StepRestore9282-src/StepRestore9282/app/src/main/AndroidManifest.xml:3:22-73
+12    <uses-permission android:name="android.permission.health.WRITE_STEPS" />
+12-->/home/subhampro/Downloads/RESTORE HEALTH/StepRestore9282-src/StepRestore9282/app/src/main/AndroidManifest.xml:4:5-77
+12-->/home/subhampro/Downloads/RESTORE HEALTH/StepRestore9282-src/StepRestore9282/app/src/main/AndroidManifest.xml:4:22-74
+13
+14    <queries>
+14-->/home/subhampro/Downloads/RESTORE HEALTH/StepRestore9282-src/StepRestore9282/app/src/main/AndroidManifest.xml:6:5-9:15
+15        <package android:name="com.google.android.apps.healthdata" />
+15-->/home/subhampro/Downloads/RESTORE HEALTH/StepRestore9282-src/StepRestore9282/app/src/main/AndroidManifest.xml:7:9-70
+15-->/home/subhampro/Downloads/RESTORE HEALTH/StepRestore9282-src/StepRestore9282/app/src/main/AndroidManifest.xml:7:18-67
+16        <package android:name="com.google.android.healthconnect.controller" />
+16-->/home/subhampro/Downloads/RESTORE HEALTH/StepRestore9282-src/StepRestore9282/app/src/main/AndroidManifest.xml:8:9-79
+16-->/home/subhampro/Downloads/RESTORE HEALTH/StepRestore9282-src/StepRestore9282/app/src/main/AndroidManifest.xml:8:18-76
+17    </queries>
+18
+19    <permission
+19-->[androidx.core:core:1.13.1] /home/subhampro/.gradle/caches/8.13/transforms/1dabfb0f6dda65a2bd8d6f8b62e71d01/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+20        android:name="com.gfit.health.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+20-->[androidx.core:core:1.13.1] /home/subhampro/.gradle/caches/8.13/transforms/1dabfb0f6dda65a2bd8d6f8b62e71d01/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+21        android:protectionLevel="signature" />
+21-->[androidx.core:core:1.13.1] /home/subhampro/.gradle/caches/8.13/transforms/1dabfb0f6dda65a2bd8d6f8b62e71d01/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+22
+23    <uses-permission android:name="com.gfit.health.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+23-->[androidx.core:core:1.13.1] /home/subhampro/.gradle/caches/8.13/transforms/1dabfb0f6dda65a2bd8d6f8b62e71d01/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+23-->[androidx.core:core:1.13.1] /home/subhampro/.gradle/caches/8.13/transforms/1dabfb0f6dda65a2bd8d6f8b62e71d01/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+24
+25    <application
+25-->/home/subhampro/Downloads/RESTORE HEALTH/StepRestore9282-src/StepRestore9282/app/src/main/AndroidManifest.xml:11:5-36:19
+26        android:allowBackup="false"
+26-->/home/subhampro/Downloads/RESTORE HEALTH/StepRestore9282-src/StepRestore9282/app/src/main/AndroidManifest.xml:12:9-36
+27        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+27-->[androidx.core:core:1.13.1] /home/subhampro/.gradle/caches/8.13/transforms/1dabfb0f6dda65a2bd8d6f8b62e71d01/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+28        android:debuggable="true"
+29        android:extractNativeLibs="false"
+30        android:icon="@android:drawable/ic_menu_mylocation"
+30-->/home/subhampro/Downloads/RESTORE HEALTH/StepRestore9282-src/StepRestore9282/app/src/main/AndroidManifest.xml:14:9-60
+31        android:label="Fit"
+31-->/home/subhampro/Downloads/RESTORE HEALTH/StepRestore9282-src/StepRestore9282/app/src/main/AndroidManifest.xml:13:9-28
+32        android:supportsRtl="true"
+32-->/home/subhampro/Downloads/RESTORE HEALTH/StepRestore9282-src/StepRestore9282/app/src/main/AndroidManifest.xml:16:9-35
+33        android:theme="@android:style/Theme.Material.Light.NoActionBar" >
+33-->/home/subhampro/Downloads/RESTORE HEALTH/StepRestore9282-src/StepRestore9282/app/src/main/AndroidManifest.xml:15:9-72
+34        <activity
+34-->/home/subhampro/Downloads/RESTORE HEALTH/StepRestore9282-src/StepRestore9282/app/src/main/AndroidManifest.xml:17:9-24:20
+35            android:name="com.gfit.health.MainActivity"
+35-->/home/subhampro/Downloads/RESTORE HEALTH/StepRestore9282-src/StepRestore9282/app/src/main/AndroidManifest.xml:18:13-41
+36            android:exported="true" >
+36-->/home/subhampro/Downloads/RESTORE HEALTH/StepRestore9282-src/StepRestore9282/app/src/main/AndroidManifest.xml:19:13-36
+37            <intent-filter>
+37-->/home/subhampro/Downloads/RESTORE HEALTH/StepRestore9282-src/StepRestore9282/app/src/main/AndroidManifest.xml:20:13-23:29
+38                <action android:name="android.intent.action.MAIN" />
+38-->/home/subhampro/Downloads/RESTORE HEALTH/StepRestore9282-src/StepRestore9282/app/src/main/AndroidManifest.xml:21:17-69
+38-->/home/subhampro/Downloads/RESTORE HEALTH/StepRestore9282-src/StepRestore9282/app/src/main/AndroidManifest.xml:21:25-66
+39
+40                <category android:name="android.intent.category.LAUNCHER" />
+40-->/home/subhampro/Downloads/RESTORE HEALTH/StepRestore9282-src/StepRestore9282/app/src/main/AndroidManifest.xml:22:17-77
+40-->/home/subhampro/Downloads/RESTORE HEALTH/StepRestore9282-src/StepRestore9282/app/src/main/AndroidManifest.xml:22:27-74
+41            </intent-filter>
+42        </activity>
+43        <activity
+43-->/home/subhampro/Downloads/RESTORE HEALTH/StepRestore9282-src/StepRestore9282/app/src/main/AndroidManifest.xml:25:9-35:20
+44            android:name="com.gfit.health.PermissionsRationaleActivity"
+44-->/home/subhampro/Downloads/RESTORE HEALTH/StepRestore9282-src/StepRestore9282/app/src/main/AndroidManifest.xml:26:13-57
+45            android:exported="true" >
+45-->/home/subhampro/Downloads/RESTORE HEALTH/StepRestore9282-src/StepRestore9282/app/src/main/AndroidManifest.xml:27:13-36
+46            <intent-filter>
+46-->/home/subhampro/Downloads/RESTORE HEALTH/StepRestore9282-src/StepRestore9282/app/src/main/AndroidManifest.xml:28:13-30:29
+47                <action android:name="androidx.health.ACTION_SHOW_PERMISSIONS_RATIONALE" />
+47-->/home/subhampro/Downloads/RESTORE HEALTH/StepRestore9282-src/StepRestore9282/app/src/main/AndroidManifest.xml:29:17-92
+47-->/home/subhampro/Downloads/RESTORE HEALTH/StepRestore9282-src/StepRestore9282/app/src/main/AndroidManifest.xml:29:25-89
+48            </intent-filter>
+49            <intent-filter>
+49-->/home/subhampro/Downloads/RESTORE HEALTH/StepRestore9282-src/StepRestore9282/app/src/main/AndroidManifest.xml:31:13-34:29
+50                <action android:name="android.intent.action.VIEW_PERMISSION_USAGE" />
+50-->/home/subhampro/Downloads/RESTORE HEALTH/StepRestore9282-src/StepRestore9282/app/src/main/AndroidManifest.xml:32:17-86
+50-->/home/subhampro/Downloads/RESTORE HEALTH/StepRestore9282-src/StepRestore9282/app/src/main/AndroidManifest.xml:32:25-83
+51
+52                <category android:name="android.intent.category.HEALTH_PERMISSIONS" />
+52-->/home/subhampro/Downloads/RESTORE HEALTH/StepRestore9282-src/StepRestore9282/app/src/main/AndroidManifest.xml:33:17-87
+52-->/home/subhampro/Downloads/RESTORE HEALTH/StepRestore9282-src/StepRestore9282/app/src/main/AndroidManifest.xml:33:27-84
+53            </intent-filter>
+54        </activity>
+55
+56        <service
+56-->[androidx.health.connect:connect-client:1.1.0] /home/subhampro/.gradle/caches/8.13/transforms/11a1986bb3c44cbe0582fd038c040768/transformed/connect-client-1.1.0/AndroidManifest.xml:24:9-32:19
+57            android:name="androidx.health.platform.client.impl.sdkservice.HealthDataSdkService"
+57-->[androidx.health.connect:connect-client:1.1.0] /home/subhampro/.gradle/caches/8.13/transforms/11a1986bb3c44cbe0582fd038c040768/transformed/connect-client-1.1.0/AndroidManifest.xml:25:13-96
+58            android:enabled="true"
+58-->[androidx.health.connect:connect-client:1.1.0] /home/subhampro/.gradle/caches/8.13/transforms/11a1986bb3c44cbe0582fd038c040768/transformed/connect-client-1.1.0/AndroidManifest.xml:26:13-35
+59            android:exported="true" >
+59-->[androidx.health.connect:connect-client:1.1.0] /home/subhampro/.gradle/caches/8.13/transforms/11a1986bb3c44cbe0582fd038c040768/transformed/connect-client-1.1.0/AndroidManifest.xml:27:13-36
+60            <intent-filter>
+60-->[androidx.health.connect:connect-client:1.1.0] /home/subhampro/.gradle/caches/8.13/transforms/11a1986bb3c44cbe0582fd038c040768/transformed/connect-client-1.1.0/AndroidManifest.xml:29:13-31:29
+61                <action android:name="androidx.health.platform.client.ACTION_BIND_SDK_SERVICE" />
+61-->[androidx.health.connect:connect-client:1.1.0] /home/subhampro/.gradle/caches/8.13/transforms/11a1986bb3c44cbe0582fd038c040768/transformed/connect-client-1.1.0/AndroidManifest.xml:30:17-98
+61-->[androidx.health.connect:connect-client:1.1.0] /home/subhampro/.gradle/caches/8.13/transforms/11a1986bb3c44cbe0582fd038c040768/transformed/connect-client-1.1.0/AndroidManifest.xml:30:25-95
+62            </intent-filter>
+63        </service>
+64
+65        <provider
+65-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/subhampro/.gradle/caches/8.13/transforms/81f7ddce21ac9dc38e222b2422af5647/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+66            android:name="androidx.startup.InitializationProvider"
+66-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/subhampro/.gradle/caches/8.13/transforms/81f7ddce21ac9dc38e222b2422af5647/transformed/profileinstaller-1.4.0/AndroidManifest.xml:25:13-67
+67            android:authorities="com.gfit.health.androidx-startup"
+67-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/subhampro/.gradle/caches/8.13/transforms/81f7ddce21ac9dc38e222b2422af5647/transformed/profileinstaller-1.4.0/AndroidManifest.xml:26:13-68
+68            android:exported="false" >
+68-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/subhampro/.gradle/caches/8.13/transforms/81f7ddce21ac9dc38e222b2422af5647/transformed/profileinstaller-1.4.0/AndroidManifest.xml:27:13-37
+69            <meta-data
+69-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/subhampro/.gradle/caches/8.13/transforms/81f7ddce21ac9dc38e222b2422af5647/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+70                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+70-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/subhampro/.gradle/caches/8.13/transforms/81f7ddce21ac9dc38e222b2422af5647/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+71                android:value="androidx.startup" />
+71-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/subhampro/.gradle/caches/8.13/transforms/81f7ddce21ac9dc38e222b2422af5647/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+72        </provider>
+73
+74        <receiver
+74-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/subhampro/.gradle/caches/8.13/transforms/81f7ddce21ac9dc38e222b2422af5647/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+75            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+75-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/subhampro/.gradle/caches/8.13/transforms/81f7ddce21ac9dc38e222b2422af5647/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+76            android:directBootAware="false"
+76-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/subhampro/.gradle/caches/8.13/transforms/81f7ddce21ac9dc38e222b2422af5647/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+77            android:enabled="true"
+77-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/subhampro/.gradle/caches/8.13/transforms/81f7ddce21ac9dc38e222b2422af5647/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+78            android:exported="true"
+78-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/subhampro/.gradle/caches/8.13/transforms/81f7ddce21ac9dc38e222b2422af5647/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+79            android:permission="android.permission.DUMP" >
+79-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/subhampro/.gradle/caches/8.13/transforms/81f7ddce21ac9dc38e222b2422af5647/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+80            <intent-filter>
+80-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/subhampro/.gradle/caches/8.13/transforms/81f7ddce21ac9dc38e222b2422af5647/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+81                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+81-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/subhampro/.gradle/caches/8.13/transforms/81f7ddce21ac9dc38e222b2422af5647/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+81-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/subhampro/.gradle/caches/8.13/transforms/81f7ddce21ac9dc38e222b2422af5647/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+82            </intent-filter>
+83            <intent-filter>
+83-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/subhampro/.gradle/caches/8.13/transforms/81f7ddce21ac9dc38e222b2422af5647/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+84                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+84-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/subhampro/.gradle/caches/8.13/transforms/81f7ddce21ac9dc38e222b2422af5647/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+84-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/subhampro/.gradle/caches/8.13/transforms/81f7ddce21ac9dc38e222b2422af5647/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+85            </intent-filter>
+86            <intent-filter>
+86-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/subhampro/.gradle/caches/8.13/transforms/81f7ddce21ac9dc38e222b2422af5647/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+87                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+87-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/subhampro/.gradle/caches/8.13/transforms/81f7ddce21ac9dc38e222b2422af5647/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+87-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/subhampro/.gradle/caches/8.13/transforms/81f7ddce21ac9dc38e222b2422af5647/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+88            </intent-filter>
+89            <intent-filter>
+89-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/subhampro/.gradle/caches/8.13/transforms/81f7ddce21ac9dc38e222b2422af5647/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+90                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+90-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/subhampro/.gradle/caches/8.13/transforms/81f7ddce21ac9dc38e222b2422af5647/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+90-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/subhampro/.gradle/caches/8.13/transforms/81f7ddce21ac9dc38e222b2422af5647/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+91            </intent-filter>
+92        </receiver>
+93    </application>
+94
+95</manifest>
