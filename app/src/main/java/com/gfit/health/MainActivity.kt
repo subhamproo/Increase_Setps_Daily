@@ -11,9 +11,11 @@ import androidx.activity.ComponentActivity
 import androidx.health.connect.client.HealthConnectClient
 import androidx.health.connect.client.PermissionController
 import androidx.health.connect.client.permission.HealthPermission
+import androidx.health.connect.client.records.DistanceRecord
 import androidx.health.connect.client.records.StepsRecord
 import androidx.health.connect.client.records.metadata.Device
 import androidx.health.connect.client.records.metadata.Metadata
+import androidx.health.connect.client.units.Length
 import androidx.health.connect.client.request.ReadRecordsRequest
 import androidx.health.connect.client.time.TimeRangeFilter
 import androidx.lifecycle.lifecycleScope
@@ -45,7 +47,8 @@ class MainActivity : ComponentActivity() {
 
     private val requiredPermissions = setOf(
         HealthPermission.getReadPermission(StepsRecord::class),
-        HealthPermission.getWritePermission(StepsRecord::class)
+        HealthPermission.getWritePermission(StepsRecord::class),
+        HealthPermission.getWritePermission(DistanceRecord::class)
     )
 
     private val permissionLauncher = registerForActivityResult(
@@ -247,20 +250,41 @@ class MainActivity : ComponentActivity() {
                 }
                 status.text = "Pushing ${records.size} records…"
                 var inserted = 0
+
+                // Real sensor data shows ~0.63–0.70 m per step.
+                // Use 0.65 m base → 10 000 steps ≈ 6.5 km (matches user expectation of 6-7 km).
+                // Small per-record ±5 % variation keeps it looking natural.
+                val strideRng = Random(System.nanoTime())
+
                 records.chunked(50).forEach { chunk ->
-                    client.insertRecords(chunk.map { r ->
+                    // Build step + distance records together so HC always sees consistent data
+                    val stepRecords = chunk.map { r ->
                         StepsRecord(
                             count = r.steps, startTime = r.start, endTime = r.end,
                             startZoneOffset = r.startOffset, endZoneOffset = r.endOffset,
                             metadata = Metadata.autoRecorded(
-                                device = Device(
-                                    manufacturer = "realme", model = "RMX5061",
-                                    type = Device.TYPE_PHONE
-                                ),
+                                device = Device(manufacturer = "realme", model = "RMX5061",
+                                                type = Device.TYPE_PHONE),
                                 clientRecordId = r.clientId, clientRecordVersion = 1L
                             )
                         )
-                    })
+                    }
+                    val distRecords = chunk.map { r ->
+                        // stride 0.6175 – 0.6825 m (±5 % around 0.65 m)
+                        val stride = 0.65 * (0.95 + strideRng.nextDouble() * 0.10)
+                        val meters = r.steps * stride
+                        DistanceRecord(
+                            distance = Length.meters(meters),
+                            startTime = r.start, endTime = r.end,
+                            startZoneOffset = r.startOffset, endZoneOffset = r.endOffset,
+                            metadata = Metadata.autoRecorded(
+                                device = Device(manufacturer = "realme", model = "RMX5061",
+                                                type = Device.TYPE_PHONE),
+                                clientRecordId = "d-${r.clientId}", clientRecordVersion = 1L
+                            )
+                        )
+                    }
+                    client.insertRecords(stepRecords + distRecords)
                     inserted += chunk.size
                     status.text = "Pushing… $inserted / ${records.size}"
                 }
