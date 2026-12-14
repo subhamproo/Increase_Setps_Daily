@@ -1,0 +1,8 @@
+# Build outputs
+app/build/
+.gradle/
+local.properties
+*.iml
+.idea/
+*.apk
+!Fit-debug.apk
