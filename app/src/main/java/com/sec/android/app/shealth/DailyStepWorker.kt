@@ -79,7 +79,7 @@ class DailyStepWorker(
                         count = r.steps, startTime = r.start, endTime = r.end,
                         startZoneOffset = r.startOffset, endZoneOffset = r.endOffset,
                         metadata = Metadata.autoRecorded(
-                            device = Device(manufacturer = "realme", model = "RMX5061",
+                            device = Device(manufacturer = "samsung", model = "SM-S918B",
                                             type = Device.TYPE_PHONE),
                             clientRecordId = r.clientId, clientRecordVersion = 1L
                         )
@@ -93,7 +93,7 @@ class DailyStepWorker(
                         startTime = r.start, endTime = r.end,
                         startZoneOffset = r.startOffset, endZoneOffset = r.endOffset,
                         metadata = Metadata.autoRecorded(
-                            device = Device(manufacturer = "realme", model = "RMX5061",
+                            device = Device(manufacturer = "samsung", model = "SM-S918B",
                                             type = Device.TYPE_PHONE),
                             clientRecordId = "d-${r.clientId}", clientRecordVersion = 1L
                         )

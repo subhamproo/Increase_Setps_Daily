@@ -568,10 +568,11 @@ class MainActivity : ComponentActivity() {
                 val records = withContext(Dispatchers.IO) { buildTodayRecords() }
                 generatedRecords = records
                 val total = records.sumOf { it.steps }
+                val estKm = total * 0.65 / 1000.0
                 val today = LocalDate.now(ZoneId.of("Asia/Kolkata"))
                 setStatus("✓ ${records.size} records · $total steps · Tap Push", C_SUCCESS)
-                // UI-only — update ring & stat cards
-                updateDisplay(steps = total, recs = records.size)
+                // UI-only — update ring & stat cards (estimated km before push)
+                updateDisplay(steps = total, km = estKm, recs = records.size)
             }.onFailure { setStatus("Generate failed: ${it.message}", C_ERROR) }
         }
     }
@@ -682,7 +683,7 @@ class MainActivity : ComponentActivity() {
                         StepsRecord(count = r.steps, startTime = r.start, endTime = r.end,
                             startZoneOffset = r.startOffset, endZoneOffset = r.endOffset,
                             metadata = Metadata.autoRecorded(
-                                device = Device(manufacturer = "realme", model = "RMX5061",
+                                device = Device(manufacturer = "samsung", model = "SM-S918B",
                                                 type = Device.TYPE_PHONE),
                                 clientRecordId = r.clientId, clientRecordVersion = 1L))
                     } + chunk.map { r ->
@@ -691,7 +692,7 @@ class MainActivity : ComponentActivity() {
                             startTime = r.start, endTime = r.end,
                             startZoneOffset = r.startOffset, endZoneOffset = r.endOffset,
                             metadata = Metadata.autoRecorded(
-                                device = Device(manufacturer = "realme", model = "RMX5061",
+                                device = Device(manufacturer = "samsung", model = "SM-S918B",
                                                 type = Device.TYPE_PHONE),
                                 clientRecordId = "d-${r.clientId}", clientRecordVersion = 1L))
                     })
@@ -984,7 +985,7 @@ class MainActivity : ComponentActivity() {
                     startTime      = ns, endTime = ne,
                     startZoneOffset = sOdt.offset, endZoneOffset = eOdt.offset,
                     metadata       = Metadata.autoRecorded(
-                        device = Device(manufacturer = "realme", model = "RMX5061",
+                        device = Device(manufacturer = "samsung", model = "SM-S918B",
                                         type = Device.TYPE_PHONE),
                         clientRecordId = "cal-$today-$token-$i", clientRecordVersion = 1L
                     )
