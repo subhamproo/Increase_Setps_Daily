@@ -129,7 +129,7 @@ class DailyStepWorker(
         val rng          = Random(System.nanoTime())
         val today        = LocalDate.now(ZoneId.of("Asia/Kolkata"))
         val zone         = ZoneId.of("Asia/Kolkata")
-        val targetSteps  = 10_000L + rng.nextInt(2_001)   // 10 000 – 12 000
+        val targetSteps  = 10_000L + rng.nextInt(2_001)
 
         val file  = TEMPLATES[rng.nextInt(TEMPLATES.size)]
         val json  = JSONObject(ctx.assets.open(file).bufferedReader().use { it.readText() })
@@ -146,39 +146,49 @@ class DailyStepWorker(
         }
 
         val dayShiftSec = ChronoUnit.SECONDS.between(
-            templateDate.atStartOfDay(zone), today.atStartOfDay(zone)
-        )
-        val jitterSec  = (rng.nextInt(5401) - 2700).toLong()
-        val totalShift = dayShiftSec + jitterSec
+            templateDate.atStartOfDay(zone), today.atStartOfDay(zone))
+        val jitterSec   = (rng.nextInt(5401) - 2700).toLong()
 
         val todayMidnight = today.atStartOfDay(zone).toInstant()
         val cutoff        = Instant.now().minusSeconds(120)
+        val availableSec  = ChronoUnit.SECONDS.between(todayMidnight, cutoff).coerceAtLeast(1800L)
 
-        data class S(val s: Instant, val e: Instant,
-                     val sOff: ZoneOffset, val eOff: ZoneOffset, val steps: Long)
+        val firstTmpl   = tmpl.first().s.toInstant()
+        val tmplSpanSec = ChronoUnit.SECONDS.between(firstTmpl, tmpl.last().e.toInstant())
+                              .coerceAtLeast(1L)
 
-        fun applyShift(shift: Long) = tmpl.map { t ->
-            S(t.s.toInstant().plusSeconds(shift), t.e.toInstant().plusSeconds(shift),
-              t.s.offset, t.e.offset, t.steps)
-        }.filter { it.s >= todayMidnight && it.s < cutoff }
+        val naturalFirst = firstTmpl.plusSeconds(dayShiftSec + jitterSec)
+        val naturalLast  = tmpl.last().e.toInstant().plusSeconds(dayShiftSec + jitterSec)
 
-        var past = applyShift(totalShift)
-        if (past.size < 20) past = applyShift(dayShiftSec)
-        if (past.size < 5) {
-            val last     = tmpl.last().e.toInstant().plusSeconds(dayShiftSec)
-            val pullback = if (last > cutoff) ChronoUnit.SECONDS.between(cutoff, last) else 0L
-            past = applyShift(dayShiftSec - pullback)
+        val (baseInstant, timeCompression) = when {
+            naturalFirst >= todayMidnight && naturalLast <= cutoff ->
+                Pair(naturalFirst, 1.0)
+            tmplSpanSec <= availableSec ->
+                Pair(todayMidnight.plusSeconds(availableSec / 10), 1.0)
+            else -> {
+                val compress = availableSec.toDouble() / tmplSpanSec.toDouble()
+                Pair(todayMidnight.plusSeconds(availableSec / 20), compress)
+            }
         }
 
-        val scale = targetSteps.toDouble() / past.sumOf { it.steps }.coerceAtLeast(1L)
+        val stepScale = targetSteps.toDouble() / tmpl.sumOf { it.steps }.coerceAtLeast(1L)
         val token = System.nanoTime()
         var assigned = 0L
 
-        return past.mapIndexed { idx, r ->
-            val sc = if (idx == past.lastIndex) (targetSteps - assigned).coerceAtLeast(1L)
-                     else (r.steps * scale).toLong().coerceAtLeast(1L).also { assigned += it }
-            val id = "auto-$today-" + sha256("$token|$idx|${r.s}|$sc").take(36)
-            Rec(r.s, r.e, r.sOff, r.eOff, sc, id)
+        return tmpl.mapIndexed { idx, t ->
+            val relStartSec = ChronoUnit.SECONDS.between(firstTmpl, t.s.toInstant())
+            val relEndSec   = ChronoUnit.SECONDS.between(firstTmpl, t.e.toInstant())
+
+            val ns = baseInstant.plusSeconds((relStartSec * timeCompression).toLong())
+                         .coerceIn(todayMidnight, cutoff.minusSeconds(2))
+            val ne = baseInstant.plusSeconds((relEndSec   * timeCompression).toLong())
+                         .coerceAtMost(cutoff)
+                         .let { if (it <= ns) ns.plusSeconds(1) else it }
+
+            val sc = if (idx == tmpl.lastIndex) (targetSteps - assigned).coerceAtLeast(1L)
+                     else (t.steps * stepScale).toLong().coerceAtLeast(1L).also { assigned += it }
+            val id = "auto-$today-" + sha256("$token|$idx|$ns|$sc").take(36)
+            Rec(ns, ne, t.s.offset, t.e.offset, sc, id)
         }
     }
 

@@ -150,6 +150,8 @@ class MainActivity : ComponentActivity() {
         root.addView(sectionLabel("MANAGE"))
         root.addView(gap(px(10f)))
         root.addView(manageRow())
+        root.addView(gap(px(10f)))
+        root.addView(exportCsvButton())
         root.addView(gap(px(20f)))
         root.addView(automationCard())
         root.addView(gap(px(24f)))
@@ -291,6 +293,21 @@ class MainActivity : ComponentActivity() {
         row.addView(halfBtn("Verify",       C_TEAL)    { verifyRecords() })
         row.addView(halfBtn("Delete Today", C_ERROR)   { deleteTodayRecords() })
         return row
+    }
+
+    // ── Export CSV ────────────────────────────────────────────────────────────
+    private fun exportCsvButton() = Button(this).apply {
+        text = "⬇  Export Today's HC Data (CSV)"
+        isAllCaps = false; textSize = 14f
+        setTextColor(C_TEAL)
+        layoutParams = LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, px(52f))
+        background = GradientDrawable().apply {
+            shape = GradientDrawable.RECTANGLE
+            cornerRadius = px(14f).toFloat()
+            setColor(C_SURFACE)
+            setStroke(px(1f), Color.argb(80, Color.red(C_TEAL), Color.green(C_TEAL), Color.blue(C_TEAL)))
+        }
+        setOnClickListener { exportTodayToCSV() }
     }
 
     // ── Automation card ───────────────────────────────────────────────────────
@@ -554,6 +571,7 @@ class MainActivity : ComponentActivity() {
         val today = LocalDate.now(ZoneId.of("Asia/Kolkata"))
         val zone  = ZoneId.of("Asia/Kolkata")
         val targetSteps = 10_000L + rng.nextInt(2_001)
+
         val file  = TEMPLATES[rng.nextInt(TEMPLATES.size)]
         val json  = JSONObject(assets.open(file).bufferedReader().use { it.readText() })
         val array = json.getJSONArray("records")
@@ -571,35 +589,66 @@ class MainActivity : ComponentActivity() {
         val dayShiftSec = ChronoUnit.SECONDS.between(
             templateDate.atStartOfDay(zone), today.atStartOfDay(zone))
         val jitterSec   = (rng.nextInt(5401) - 2700).toLong()
-        val totalShift  = dayShiftSec + jitterSec
 
         val todayMidnight = today.atStartOfDay(zone).toInstant()
         val cutoff        = Instant.now().minusSeconds(120)
+        // How many seconds of today have already passed (minimum 30 min)
+        val availableSec  = ChronoUnit.SECONDS.between(todayMidnight, cutoff).coerceAtLeast(1800L)
 
-        data class S(val s: Instant, val e: Instant,
-                     val sOff: ZoneOffset, val eOff: ZoneOffset, val steps: Long)
+        val firstTmpl    = tmpl.first().s.toInstant()
+        val tmplSpanSec  = ChronoUnit.SECONDS.between(firstTmpl, tmpl.last().e.toInstant())
+                              .coerceAtLeast(1L)
 
-        fun applyShift(shift: Long) = tmpl.map { t ->
-            S(t.s.toInstant().plusSeconds(shift), t.e.toInstant().plusSeconds(shift),
-              t.s.offset, t.e.offset, t.steps)
-        }.filter { it.s >= todayMidnight && it.s < cutoff }
+        // Try natural shift first
+        val naturalFirst = firstTmpl.plusSeconds(dayShiftSec + jitterSec)
+        val naturalLast  = tmpl.last().e.toInstant().plusSeconds(dayShiftSec + jitterSec)
 
-        var past = applyShift(totalShift)
-        if (past.size < 20) past = applyShift(dayShiftSec)
-        if (past.size < 5) {
-            val last     = tmpl.last().e.toInstant().plusSeconds(dayShiftSec)
-            val pullback = if (last > cutoff) ChronoUnit.SECONDS.between(cutoff, last) else 0L
-            past = applyShift(dayShiftSec - pullback)
+        // Decide base anchor and time compression factor
+        // timeCompression < 1.0 means we compress the template to fit available time
+        // timeCompression = 1.0 means natural spacing is preserved
+        val (baseInstant, timeCompression) = when {
+            // ✓ Best case: all records fall naturally within today's past window
+            naturalFirst >= todayMidnight && naturalLast <= cutoff ->
+                Pair(naturalFirst, 1.0)
+
+            // Template span fits in available window — reposition with small margin
+            tmplSpanSec <= availableSec -> {
+                val startOffset = availableSec / 10   // 10% margin from midnight
+                Pair(todayMidnight.plusSeconds(startOffset), 1.0)
+            }
+
+            // Need to compress: template wider than past time available today
+            // e.g. it's 7 AM but template runs 05:27–15:19 (too long for 7 h window)
+            // Compress proportionally so ALL records still fit — step scale stays ~1.27x
+            else -> {
+                val compress = availableSec.toDouble() / tmplSpanSec.toDouble()
+                val startOffset = availableSec / 20   // 5% margin
+                Pair(todayMidnight.plusSeconds(startOffset), compress)
+            }
         }
 
-        val scale = targetSteps.toDouble() / past.sumOf { it.steps }.coerceAtLeast(1L)
-        val token = System.nanoTime(); var assigned = 0L
+        // Always use ALL template records — step scale stays realistic (≈1.27×)
+        val stepScale = targetSteps.toDouble() / tmpl.sumOf { it.steps }.coerceAtLeast(1L)
+        val token     = System.nanoTime()
+        var assigned  = 0L
 
-        return past.mapIndexed { idx, r ->
-            val sc = if (idx == past.lastIndex) (targetSteps - assigned).coerceAtLeast(1L)
-                     else (r.steps * scale).toLong().coerceAtLeast(1L).also { assigned += it }
-            val id = "fit-$today-" + sha256("$token|$idx|${r.s}|$sc").take(36)
-            GeneratedRecord(r.s, r.e, r.sOff, r.eOff, sc, id)
+        return tmpl.mapIndexed { idx, t ->
+            val relStartSec = ChronoUnit.SECONDS.between(firstTmpl, t.s.toInstant())
+            val relEndSec   = ChronoUnit.SECONDS.between(firstTmpl, t.e.toInstant())
+
+            val ns = baseInstant.plusSeconds((relStartSec * timeCompression).toLong())
+                         .coerceIn(todayMidnight, cutoff.minusSeconds(2))
+            val ne = baseInstant.plusSeconds((relEndSec   * timeCompression).toLong())
+                         .coerceAtMost(cutoff)
+                         .let { if (it <= ns) ns.plusSeconds(1) else it }
+
+            val sc = if (idx == tmpl.lastIndex)
+                (targetSteps - assigned).coerceAtLeast(1L)
+            else
+                (t.steps * stepScale).toLong().coerceAtLeast(1L).also { assigned += it }
+
+            val id = "fit-$today-" + sha256("$token|$idx|$ns|$sc").take(36)
+            GeneratedRecord(ns, ne, t.s.offset, t.e.offset, sc, id)
         }
     }
 
@@ -713,6 +762,181 @@ class MainActivity : ComponentActivity() {
             .putBoolean("auto_push_enabled", false).apply()
         refreshAutoChip(false)
         setStatus("Auto-push cancelled.", C_TEXT2)
+    }
+
+    // ═══════════════════════════════════════════════════════════════════════════
+    //  EXPORT  — reads ALL sources from HC, saves CSV to Downloads
+    // ═══════════════════════════════════════════════════════════════════════════
+    private fun exportTodayToCSV() {
+        lifecycleScope.launch {
+            runCatching {
+                val g = client.permissionController.getGrantedPermissions()
+                if (!g.containsAll(requiredPermissions)) {
+                    setStatus("Grant permissions first.", C_TEXT2); return@launch
+                }
+                setStatus("Reading all HC data for today…", C_TEXT2)
+
+                val today  = LocalDate.now(ZoneId.of("Asia/Kolkata"))
+                val zone   = ZoneId.of("Asia/Kolkata")
+                val filter = TimeRangeFilter.between(
+                    today.atStartOfDay(zone).toInstant(),
+                    today.plusDays(1).atStartOfDay(zone).toInstant()
+                )
+
+                // Read ALL steps + ALL distance (every source)
+                val stepResp = withContext(Dispatchers.IO) {
+                    client.readRecords(ReadRecordsRequest(StepsRecord::class,    filter))
+                }
+                val distResp = withContext(Dispatchers.IO) {
+                    client.readRecords(ReadRecordsRequest(DistanceRecord::class, filter))
+                }
+
+                val stepRecs = stepResp.records
+                val distRecs = distResp.records
+
+                setStatus("Building CSV: ${stepRecs.size} step + ${distRecs.size} dist records…", C_TEXT2)
+
+                val csv = withContext(Dispatchers.IO) { buildCsv(today, stepRecs, distRecs) }
+                val filename = "fit_hc_export_$today.csv"
+
+                val savedPath = withContext(Dispatchers.IO) { saveToDownloads(csv, filename) }
+
+                val totalSteps = stepRecs.sumOf { it.count }
+                val totalKm    = distRecs.sumOf { it.distance.inMeters } / 1000.0
+                val sources    = (stepRecs.map { it.metadata.dataOrigin.packageName } +
+                                  distRecs.map { it.metadata.dataOrigin.packageName })
+                                     .toSet().size
+
+                setStatus("✓ Exported!\n" +
+                    "${stepRecs.size} step + ${distRecs.size} dist records\n" +
+                    "$totalSteps steps · ${"%.2f".format(totalKm)} km · $sources sources\n" +
+                    "Saved: Downloads/$filename", C_SUCCESS)
+
+            }.onFailure { setStatus("Export failed: ${it.message}", C_ERROR) }
+        }
+    }
+
+    private fun appLabel(pkg: String): String = try {
+        packageManager.getApplicationLabel(
+            packageManager.getApplicationInfo(pkg, 0)
+        ).toString()
+    } catch (_: Exception) { pkg.substringAfterLast('.') }
+
+    private fun buildCsv(
+        today: LocalDate,
+        stepRecs: List<StepsRecord>,
+        distRecs: List<DistanceRecord>
+    ): String {
+        val sb = StringBuilder()
+        val now = java.time.ZonedDateTime.now(ZoneId.of("Asia/Kolkata"))
+            .format(DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss z"))
+
+        sb.appendLine("Fit Health Connect Export — $today")
+        sb.appendLine("Generated: $now")
+        sb.appendLine("Device: realme RMX5061")
+        sb.appendLine()
+
+        // ── STEP RECORDS ──────────────────────────────────────────────────────
+        sb.appendLine("=== STEP RECORDS (${stepRecs.size} total) ===")
+        sb.appendLine("#,App Name,Package,Start Time,End Time,Steps,Recording Method,Device Manufacturer,Device Model")
+
+        stepRecs.sortedBy { it.startTime }.forEachIndexed { i, r ->
+            val pkg  = r.metadata.dataOrigin.packageName
+            val app  = appLabel(pkg)
+            val stz  = r.startZoneOffset ?: ZoneOffset.of("+05:30")
+            val etz  = r.endZoneOffset   ?: ZoneOffset.of("+05:30")
+            val st   = r.startTime.atOffset(stz)
+                .format(DateTimeFormatter.ofPattern("yyyy-MM-dd'T'HH:mm:ss.SSSxxx"))
+            val et   = r.endTime.atOffset(etz)
+                .format(DateTimeFormatter.ofPattern("yyyy-MM-dd'T'HH:mm:ss.SSSxxx"))
+            val mfr  = r.metadata.device?.manufacturer ?: ""
+            val mdl  = r.metadata.device?.model        ?: ""
+            val recM = when (r.metadata.recordingMethod) {
+                1    -> "actively_recorded"
+                2    -> "auto_recorded"
+                3    -> "manual_entry"
+                else -> "unknown"
+            }
+            sb.appendLine("${i + 1},\"$app\",\"$pkg\",\"$st\",\"$et\",${r.count},\"$recM\",\"$mfr\",\"$mdl\"")
+        }
+
+        sb.appendLine()
+
+        // ── DISTANCE RECORDS ──────────────────────────────────────────────────
+        sb.appendLine("=== DISTANCE RECORDS (${distRecs.size} total) ===")
+        sb.appendLine("#,App Name,Package,Start Time,End Time,Distance (m),Recording Method,Device Manufacturer,Device Model")
+
+        distRecs.sortedBy { it.startTime }.forEachIndexed { i, r ->
+            val pkg  = r.metadata.dataOrigin.packageName
+            val app  = appLabel(pkg)
+            val stz  = r.startZoneOffset ?: ZoneOffset.of("+05:30")
+            val etz  = r.endZoneOffset   ?: ZoneOffset.of("+05:30")
+            val st   = r.startTime.atOffset(stz)
+                .format(DateTimeFormatter.ofPattern("yyyy-MM-dd'T'HH:mm:ss.SSSxxx"))
+            val et   = r.endTime.atOffset(etz)
+                .format(DateTimeFormatter.ofPattern("yyyy-MM-dd'T'HH:mm:ss.SSSxxx"))
+            val mfr  = r.metadata.device?.manufacturer ?: ""
+            val mdl  = r.metadata.device?.model        ?: ""
+            val recM = when (r.metadata.recordingMethod) {
+                1    -> "actively_recorded"
+                2    -> "auto_recorded"
+                3    -> "manual_entry"
+                else -> "unknown"
+            }
+            sb.appendLine("${i + 1},\"$app\",\"$pkg\",\"$st\",\"$et\",${"%.4f".format(r.distance.inMeters)},\"$recM\",\"$mfr\",\"$mdl\"")
+        }
+
+        sb.appendLine()
+
+        // ── SUMMARY BY SOURCE ─────────────────────────────────────────────────
+        sb.appendLine("=== SUMMARY BY SOURCE ===")
+        sb.appendLine("App Name,Package,Step Records,Total Steps,Distance Records,Total Distance (km)")
+        val allPkgs = (stepRecs.map { it.metadata.dataOrigin.packageName } +
+                       distRecs.map { it.metadata.dataOrigin.packageName }).toSet()
+        allPkgs.sorted().forEach { pkg ->
+            val app    = appLabel(pkg)
+            val sRecs  = stepRecs.filter { it.metadata.dataOrigin.packageName == pkg }
+            val dRecs  = distRecs.filter { it.metadata.dataOrigin.packageName == pkg }
+            val sTotal = sRecs.sumOf { it.count }
+            val dTotal = dRecs.sumOf { it.distance.inMeters } / 1000.0
+            sb.appendLine("\"$app\",\"$pkg\",${sRecs.size},$sTotal,${dRecs.size},${"%.3f".format(dTotal)}")
+        }
+
+        sb.appendLine()
+        sb.appendLine("GRAND TOTAL,ALL SOURCES,${stepRecs.size},${stepRecs.sumOf { it.count }},${distRecs.size},${"%.3f".format(distRecs.sumOf { it.distance.inMeters } / 1000.0)}")
+
+        return sb.toString()
+    }
+
+    @Suppress("DEPRECATION")
+    private fun saveToDownloads(content: String, filename: String): String {
+        return if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+            // Android 10+ — MediaStore (no WRITE permission needed)
+            val values = android.content.ContentValues().apply {
+                put(android.provider.MediaStore.Downloads.DISPLAY_NAME, filename)
+                put(android.provider.MediaStore.Downloads.MIME_TYPE, "text/csv")
+                put(android.provider.MediaStore.Downloads.RELATIVE_PATH, "Download/Fit Exports/")
+                put(android.provider.MediaStore.Downloads.IS_PENDING, 1)
+            }
+            val uri = contentResolver.insert(
+                android.provider.MediaStore.Downloads.EXTERNAL_CONTENT_URI, values
+            )!!
+            contentResolver.openOutputStream(uri)!!.use { os ->
+                os.write(content.toByteArray(Charsets.UTF_8))
+            }
+            values.clear()
+            values.put(android.provider.MediaStore.Downloads.IS_PENDING, 0)
+            contentResolver.update(uri, values, null, null)
+            "Download/Fit Exports/$filename"
+        } else {
+            // Android 9 — legacy external storage
+            val dir = android.os.Environment
+                .getExternalStoragePublicDirectory(android.os.Environment.DIRECTORY_DOWNLOADS)
+            val sub = java.io.File(dir, "Fit Exports").also { it.mkdirs() }
+            val file = java.io.File(sub, filename)
+            file.writeText(content, Charsets.UTF_8)
+            file.absolutePath
+        }
     }
 
     // ── Util ──────────────────────────────────────────────────────────────────
