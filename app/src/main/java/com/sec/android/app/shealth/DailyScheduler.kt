@@ -1,4 +1,4 @@
-package com.gfit.health
+package com.sec.android.app.shealth
 
 import android.content.Context
 import androidx.work.*

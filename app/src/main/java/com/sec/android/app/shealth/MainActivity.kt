@@ -1,4 +1,4 @@
-package com.gfit.health
+package com.sec.android.app.shealth
 
 import android.Manifest
 import android.content.Context
@@ -22,6 +22,8 @@ import androidx.health.connect.client.records.metadata.Metadata
 import androidx.health.connect.client.request.ReadRecordsRequest
 import androidx.health.connect.client.time.TimeRangeFilter
 import androidx.health.connect.client.units.Length
+import androidx.health.connect.client.records.TotalCaloriesBurnedRecord
+import androidx.health.connect.client.units.Energy
 import androidx.lifecycle.lifecycleScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
@@ -60,6 +62,7 @@ class MainActivity : ComponentActivity() {
     private lateinit var status: TextView
     private lateinit var client: HealthConnectClient
     private var generatedRecords: List<GeneratedRecord>? = null
+    private var generatedTemplateFile: String = "realme_google_fit_steps_2026-12-09.json"
 
     private val TEMPLATES = listOf(
         "realme_google_fit_steps_2026-12-07.json",
@@ -67,11 +70,18 @@ class MainActivity : ComponentActivity() {
         "realme_google_fit_steps_2026-12-09.json"
     )
 
+    private val CAL_TEMPLATES = mapOf(
+        "realme_google_fit_steps_2026-12-07.json" to "realme_calories_2026-12-07.json",
+        "realme_google_fit_steps_2026-12-08.json" to "realme_calories_2026-12-08.json",
+        "realme_google_fit_steps_2026-12-09.json" to "realme_calories_2026-12-09.json"
+    )
+
     private val requiredPermissions = setOf(
         HealthPermission.getReadPermission(StepsRecord::class),
         HealthPermission.getWritePermission(StepsRecord::class),
         HealthPermission.getReadPermission(DistanceRecord::class),
-        HealthPermission.getWritePermission(DistanceRecord::class)
+        HealthPermission.getWritePermission(DistanceRecord::class),
+        HealthPermission.getWritePermission(TotalCaloriesBurnedRecord::class)
     )
 
     private val permissionLauncher = registerForActivityResult(
@@ -573,6 +583,7 @@ class MainActivity : ComponentActivity() {
         val targetSteps = 10_000L + rng.nextInt(2_001)
 
         val file  = TEMPLATES[rng.nextInt(TEMPLATES.size)]
+        generatedTemplateFile = file
         val json  = JSONObject(assets.open(file).bufferedReader().use { it.readText() })
         val array = json.getJSONArray("records")
         val templateDate = LocalDate.parse(json.getString("date"))
@@ -687,6 +698,14 @@ class MainActivity : ComponentActivity() {
                     inserted += chunk.size
                     setStatus("Pushing… $inserted / ${records.size}", C_TEXT2)
                 }
+                // Push real calorie records for the same template date
+                try {
+                    val cals = loadCaloriesForToday(generatedTemplateFile)
+                    if (cals.isNotEmpty()) {
+                        cals.chunked(30).forEach { client.insertRecords(it) }
+                    }
+                } catch (_: Exception) { /* calories optional — skip on error */ }
+
                 val total = records.sumOf { it.steps }
                 val km    = total * 0.65 / 1000.0
                 val today = LocalDate.now(ZoneId.of("Asia/Kolkata"))
@@ -937,6 +956,42 @@ class MainActivity : ComponentActivity() {
             file.writeText(content, Charsets.UTF_8)
             file.absolutePath
         }
+    }
+
+
+    // ── Load real calorie records (re-dated to today) ─────────────────────────
+    private fun loadCaloriesForToday(templateFile: String): List<TotalCaloriesBurnedRecord> {
+        val calFile = CAL_TEMPLATES[templateFile] ?: return emptyList()
+        val json = JSONObject(assets.open(calFile).bufferedReader().use { it.readText() })
+        val array = json.getJSONArray("records")
+        val templateDate = LocalDate.parse(json.getString("date"))
+        val today = LocalDate.now(ZoneId.of("Asia/Kolkata"))
+        val zone  = ZoneId.of("Asia/Kolkata")
+        val dayShiftSec = ChronoUnit.SECONDS.between(
+            templateDate.atStartOfDay(zone), today.atStartOfDay(zone))
+        val token = System.nanoTime()
+        val result = ArrayList<TotalCaloriesBurnedRecord>(array.length())
+        for (i in 0 until array.length()) {
+            val o = array.getJSONObject(i)
+            val sOdt = OffsetDateTime.parse(o.getString("start_time"))
+            val eOdt = OffsetDateTime.parse(o.getString("end_time"))
+            val kcal = o.getDouble("kcal")
+            val ns   = sOdt.toInstant().plusSeconds(dayShiftSec)
+            val ne   = eOdt.toInstant().plusSeconds(dayShiftSec)
+            if (ns < Instant.now()) {
+                result.add(TotalCaloriesBurnedRecord(
+                    energy         = Energy.kilocalories(kcal),
+                    startTime      = ns, endTime = ne,
+                    startZoneOffset = sOdt.offset, endZoneOffset = eOdt.offset,
+                    metadata       = Metadata.autoRecorded(
+                        device = Device(manufacturer = "realme", model = "RMX5061",
+                                        type = Device.TYPE_PHONE),
+                        clientRecordId = "cal-$today-$token-$i", clientRecordVersion = 1L
+                    )
+                ))
+            }
+        }
+        return result
     }
 
     // ── Util ──────────────────────────────────────────────────────────────────

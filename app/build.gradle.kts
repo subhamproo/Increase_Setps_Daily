@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.gfit.health"
+    namespace = "com.sec.android.app.shealth"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.gfit.health"
+        applicationId = "com.sec.android.app.shealth"
         minSdk = 28
         targetSdk = 35
         versionCode = 1

@@ -1,4 +1,4 @@
-package com.gfit.health
+package com.sec.android.app.shealth
 
 import android.app.Activity
 import android.os.Bundle
