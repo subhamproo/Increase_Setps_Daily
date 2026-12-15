@@ -683,7 +683,7 @@ class MainActivity : ComponentActivity() {
                         StepsRecord(count = r.steps, startTime = r.start, endTime = r.end,
                             startZoneOffset = r.startOffset, endZoneOffset = r.endOffset,
                             metadata = Metadata.autoRecorded(
-                                device = Device(manufacturer = "samsung", model = "SM-S918B",
+                                device = Device(manufacturer = "realme", model = "RMX5061",
                                                 type = Device.TYPE_PHONE),
                                 clientRecordId = r.clientId, clientRecordVersion = 1L))
                     } + chunk.map { r ->
@@ -692,7 +692,7 @@ class MainActivity : ComponentActivity() {
                             startTime = r.start, endTime = r.end,
                             startZoneOffset = r.startOffset, endZoneOffset = r.endOffset,
                             metadata = Metadata.autoRecorded(
-                                device = Device(manufacturer = "samsung", model = "SM-S918B",
+                                device = Device(manufacturer = "realme", model = "RMX5061",
                                                 type = Device.TYPE_PHONE),
                                 clientRecordId = "d-${r.clientId}", clientRecordVersion = 1L))
                     })
@@ -985,7 +985,7 @@ class MainActivity : ComponentActivity() {
                     startTime      = ns, endTime = ne,
                     startZoneOffset = sOdt.offset, endZoneOffset = eOdt.offset,
                     metadata       = Metadata.autoRecorded(
-                        device = Device(manufacturer = "samsung", model = "SM-S918B",
+                        device = Device(manufacturer = "realme", model = "RMX5061",
                                         type = Device.TYPE_PHONE),
                         clientRecordId = "cal-$today-$token-$i", clientRecordVersion = 1L
                     )
